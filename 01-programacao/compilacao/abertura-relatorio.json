@@ -1,0 +1,15 @@
+{
+  "warnings": [],
+  "fatalErrors": [],
+  "pous": [
+    {
+      "name": "main",
+      "type": "program",
+      "language": "ld",
+      "variables": 33,
+      "rungs": 33
+    }
+  ],
+  "board": "OpenPLC Simulator",
+  "roundTrip": true
+}

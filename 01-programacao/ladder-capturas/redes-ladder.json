@@ -1,0 +1,291 @@
+[
+  {
+    "rede": 1,
+    "comentario": "G1 INICIALIZAÇÃO SEGURA E DECODIFICAÇÃO. ESTADO inicia em 0 (vermelho nas duas ruas por 1 s). ST_E0 := (ESTADO = 0) -> Partida: vermelho nas duas ruas.",
+    "elementos": [
+      "EQ{IN1=ESTADO, IN2=0, OUT=ST_E0}"
+    ]
+  },
+  {
+    "rede": 2,
+    "comentario": "G1 Decodificação. ST_E1 := (ESTADO = 1) -> E1: A verde, B vermelho.",
+    "elementos": [
+      "EQ{IN1=ESTADO, IN2=1, OUT=ST_E1}"
+    ]
+  },
+  {
+    "rede": 3,
+    "comentario": "G1 Decodificação. ST_E2 := (ESTADO = 2) -> E2: A amarelo, B vermelho.",
+    "elementos": [
+      "EQ{IN1=ESTADO, IN2=2, OUT=ST_E2}"
+    ]
+  },
+  {
+    "rede": 4,
+    "comentario": "G1 Decodificação. ST_E3 := (ESTADO = 3) -> E3: vermelho nas duas ruas.",
+    "elementos": [
+      "EQ{IN1=ESTADO, IN2=3, OUT=ST_E3}"
+    ]
+  },
+  {
+    "rede": 5,
+    "comentario": "G1 Decodificação. ST_E4 := (ESTADO = 4) -> E4: A vermelho, B verde.",
+    "elementos": [
+      "EQ{IN1=ESTADO, IN2=4, OUT=ST_E4}"
+    ]
+  },
+  {
+    "rede": 6,
+    "comentario": "G1 Decodificação. ST_E5 := (ESTADO = 5) -> E5: A vermelho, B amarelo.",
+    "elementos": [
+      "EQ{IN1=ESTADO, IN2=5, OUT=ST_E5}"
+    ]
+  },
+  {
+    "rede": 7,
+    "comentario": "G1 Decodificação. ST_E6 := (ESTADO = 6) -> E6: vermelho nas duas ruas.",
+    "elementos": [
+      "EQ{IN1=ESTADO, IN2=6, OUT=ST_E6}"
+    ]
+  },
+  {
+    "rede": 8,
+    "comentario": "G2 TEMPORIZADORES TON. T0 (T#1s) conta enquanto ST_E0 = TRUE; ao sair do estado, IN = FALSE reinicia o temporizador.",
+    "elementos": [
+      "[ST_E0]",
+      "TON T0{PT=T#1s}",
+      "(FIM_E0)"
+    ]
+  },
+  {
+    "rede": 9,
+    "comentario": "G2 T1 (T#10s) conta enquanto ST_E1 = TRUE; ao sair do estado, IN = FALSE reinicia o temporizador.",
+    "elementos": [
+      "[ST_E1]",
+      "TON T1{PT=T#10s}",
+      "(FIM_E1)"
+    ]
+  },
+  {
+    "rede": 10,
+    "comentario": "G2 T2 (T#2s) conta enquanto ST_E2 = TRUE; ao sair do estado, IN = FALSE reinicia o temporizador.",
+    "elementos": [
+      "[ST_E2]",
+      "TON T2{PT=T#2s}",
+      "(FIM_E2)"
+    ]
+  },
+  {
+    "rede": 11,
+    "comentario": "G2 T3 (T#1s) conta enquanto ST_E3 = TRUE; ao sair do estado, IN = FALSE reinicia o temporizador.",
+    "elementos": [
+      "[ST_E3]",
+      "TON T3{PT=T#1s}",
+      "(FIM_E3)"
+    ]
+  },
+  {
+    "rede": 12,
+    "comentario": "G2 T4 (T#7s) conta enquanto ST_E4 = TRUE; ao sair do estado, IN = FALSE reinicia o temporizador.",
+    "elementos": [
+      "[ST_E4]",
+      "TON T4{PT=T#7s}",
+      "(FIM_E4)"
+    ]
+  },
+  {
+    "rede": 13,
+    "comentario": "G2 T5 (T#2s) conta enquanto ST_E5 = TRUE; ao sair do estado, IN = FALSE reinicia o temporizador.",
+    "elementos": [
+      "[ST_E5]",
+      "TON T5{PT=T#2s}",
+      "(FIM_E5)"
+    ]
+  },
+  {
+    "rede": 14,
+    "comentario": "G2 T6 (T#1s) conta enquanto ST_E6 = TRUE; ao sair do estado, IN = FALSE reinicia o temporizador.",
+    "elementos": [
+      "[ST_E6]",
+      "TON T6{PT=T#1s}",
+      "(FIM_E6)"
+    ]
+  },
+  {
+    "rede": 15,
+    "comentario": "G3 TRANSIÇÕES (uma por varredura: os bits ST_E foram decodificados no início da varredura). Estado de partida concluído -> ESTADO := 1.",
+    "elementos": [
+      "[ST_E0]",
+      "[FIM_E0]",
+      "MOVE{IN=1, OUT=ESTADO}"
+    ]
+  },
+  {
+    "rede": 16,
+    "comentario": "G3 Estado E1 concluído -> ESTADO := 2.",
+    "elementos": [
+      "[ST_E1]",
+      "[FIM_E1]",
+      "MOVE{IN=2, OUT=ESTADO}"
+    ]
+  },
+  {
+    "rede": 17,
+    "comentario": "G3 Estado E2 concluído -> ESTADO := 3.",
+    "elementos": [
+      "[ST_E2]",
+      "[FIM_E2]",
+      "MOVE{IN=3, OUT=ESTADO}"
+    ]
+  },
+  {
+    "rede": 18,
+    "comentario": "G3 Estado E3 concluído -> ESTADO := 4.",
+    "elementos": [
+      "[ST_E3]",
+      "[FIM_E3]",
+      "MOVE{IN=4, OUT=ESTADO}"
+    ]
+  },
+  {
+    "rede": 19,
+    "comentario": "G3 Estado E4 concluído -> ESTADO := 5.",
+    "elementos": [
+      "[ST_E4]",
+      "[FIM_E4]",
+      "MOVE{IN=5, OUT=ESTADO}"
+    ]
+  },
+  {
+    "rede": 20,
+    "comentario": "G3 Estado E5 concluído -> ESTADO := 6.",
+    "elementos": [
+      "[ST_E5]",
+      "[FIM_E5]",
+      "MOVE{IN=6, OUT=ESTADO}"
+    ]
+  },
+  {
+    "rede": 21,
+    "comentario": "G3 Estado E6 concluído -> ESTADO := 1 (reinicia o ciclo).",
+    "elementos": [
+      "[ST_E6]",
+      "[FIM_E6]",
+      "MOVE{IN=1, OUT=ESTADO}"
+    ]
+  },
+  {
+    "rede": 22,
+    "comentario": "G4 INTERTRAVAMENTO E ESTADOS INVÁLIDOS. Nenhum ST_E ativo -> ESTADO fora de 0..6 -> ESTADO_INVALIDO.",
+    "elementos": [
+      "[/ST_E0]",
+      "[/ST_E1]",
+      "[/ST_E2]",
+      "[/ST_E3]",
+      "[/ST_E4]",
+      "[/ST_E5]",
+      "[/ST_E6]",
+      "(ESTADO_INVALIDO)"
+    ]
+  },
+  {
+    "rede": 23,
+    "comentario": "G4 Recuperação: estado inválido -> ESTADO := 0 (vermelho nas duas ruas por 1 s e reinício em E1).",
+    "elementos": [
+      "[ESTADO_INVALIDO]",
+      "MOVE{IN=0, OUT=ESTADO}"
+    ]
+  },
+  {
+    "rede": 24,
+    "comentario": "G4 Permissão do verde da Rua A: somente em E1 e somente se a Rua B não estiver em verde (E4) nem amarelo (E5).",
+    "elementos": [
+      "[ST_E1]",
+      "[/ST_E4]",
+      "[/ST_E5]",
+      "(LIB_A_VERDE)"
+    ]
+  },
+  {
+    "rede": 25,
+    "comentario": "G4 Permissão do amarelo da Rua A: somente em E2 e com a Rua B fora de E4/E5.",
+    "elementos": [
+      "[ST_E2]",
+      "[/ST_E4]",
+      "[/ST_E5]",
+      "(LIB_A_AMARELO)"
+    ]
+  },
+  {
+    "rede": 26,
+    "comentario": "G4 Permissão do verde da Rua B: somente em E4 e somente se a Rua A não estiver em verde (E1) nem amarelo (E2).",
+    "elementos": [
+      "[ST_E4]",
+      "[/ST_E1]",
+      "[/ST_E2]",
+      "(LIB_B_VERDE)"
+    ]
+  },
+  {
+    "rede": 27,
+    "comentario": "G4 Permissão do amarelo da Rua B: somente em E5 e com a Rua A fora de E1/E2.",
+    "elementos": [
+      "[ST_E5]",
+      "[/ST_E1]",
+      "[/ST_E2]",
+      "(LIB_B_AMARELO)"
+    ]
+  },
+  {
+    "rede": 28,
+    "comentario": "G5 SAÍDAS DA RUA A. Verde aceso somente com a permissão LIB_A_VERDE.",
+    "elementos": [
+      "[LIB_A_VERDE]",
+      "(A_VERDE)"
+    ]
+  },
+  {
+    "rede": 29,
+    "comentario": "G5 Amarelo aceso com LIB_A_AMARELO e sem verde (exclusividade dos sinais da Rua A).",
+    "elementos": [
+      "[LIB_A_AMARELO]",
+      "[/LIB_A_VERDE]",
+      "(A_AMARELO)"
+    ]
+  },
+  {
+    "rede": 30,
+    "comentario": "G5 Vermelho aceso sempre que não houver verde nem amarelo: estado seguro por padrão (Rua A).",
+    "elementos": [
+      "[/LIB_A_VERDE]",
+      "[/LIB_A_AMARELO]",
+      "(A_VERMELHO)"
+    ]
+  },
+  {
+    "rede": 31,
+    "comentario": "G6 SAÍDAS DA RUA B. Verde aceso somente com a permissão LIB_B_VERDE.",
+    "elementos": [
+      "[LIB_B_VERDE]",
+      "(B_VERDE)"
+    ]
+  },
+  {
+    "rede": 32,
+    "comentario": "G6 Amarelo aceso com LIB_B_AMARELO e sem verde (exclusividade dos sinais da Rua B).",
+    "elementos": [
+      "[LIB_B_AMARELO]",
+      "[/LIB_B_VERDE]",
+      "(B_AMARELO)"
+    ]
+  },
+  {
+    "rede": 33,
+    "comentario": "G6 Vermelho aceso sempre que não houver verde nem amarelo: estado seguro por padrão (Rua B).",
+    "elementos": [
+      "[/LIB_B_VERDE]",
+      "[/LIB_B_AMARELO]",
+      "(B_VERMELHO)"
+    ]
+  }
+]

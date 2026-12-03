@@ -1,0 +1,26 @@
+{
+  "descricao": "Execução do diagram.json + sketch.ino (simulação comportamental, não o Ladder) no site wokwi.com, projeto ESP32 novo, sem salvar nem compartilhar. Estados dos LEDs lidos da propriedade 'value'/'brightness' dos elementos wokwi-led na página; tempo lido do relógio de simulação do Wokwi.",
+  "data": "2026-12-03",
+  "compilacao": "build na nuvem do Wokwi concluído; firmware iniciou e imprimiu a mensagem de partida",
+  "ordem_dos_bits": "A_VERMELHO A_AMARELO A_VERDE B_VERMELHO B_AMARELO B_VERDE",
+  "monitor_serial": [
+    "Simulacao comportamental (nao e o Ladder). Partida: E0, vermelho nas duas ruas.",
+    "t=1.50 s  -> E1", "t=11.50 s  -> E2", "t=13.50 s  -> E3", "t=14.50 s  -> E4", "t=21.50 s  -> E5", "t=23.50 s  -> E6",
+    "t=24.50 s  -> E1", "t=34.50 s  -> E2", "t=36.50 s  -> E3", "t=37.50 s  -> E4", "t=44.50 s  -> E5", "t=46.50 s  -> E6",
+    "t=47.50 s  -> E1", "t=57.50 s  -> E2", "t=59.50 s  -> E3", "t=60.50 s  -> E4", "t=67.50 s  -> E5", "t=69.50 s  -> E6",
+    "t=70.50 s  -> E1", "t=80.50 s  -> E2", "t=82.50 s  -> E3", "t=83.50 s  -> E4", "t=90.50 s  -> E5", "t=92.50 s  -> E6",
+    "t=93.50 s  -> E1", "t=103.50 s  -> E2"
+  ],
+  "duracoes_medidas_s": {"E1": 10.0, "E2": 2.0, "E3": 1.0, "E4": 7.0, "E5": 2.0, "E6": 1.0, "ciclo": 23.0, "ciclos_completos": 4},
+  "padroes_estaveis_observados": {
+    "E1": "001100", "E2": "010100", "E3": "100100", "E4": "100001", "E5": "100010", "E6": "100100"
+  },
+  "amostragem": {
+    "amostras": 3787,
+    "intervalo_tempo_simulado_s": [9.55, 99.30],
+    "verde_ou_amarelo_nas_duas_ruas": 0,
+    "rua_sem_nenhuma_lampada": 0,
+    "amostras_com_duas_lampadas_da_mesma_rua": "apenas nas trocas, em janelas de 63 a 97 ms, com brilho parcial e cruzado (ex.: 0,14/1 -> 0,48/0,95 -> 0,71/0,84 -> 0,90/0,61). Interpretação (não medida nos pinos): é compatível com o esmaecimento da renderização do LED no Wokwi, pois o sketch escreve as 6 saídas em sequência na mesma passagem do loop (intervalo de microssegundos entre as escritas, não de dezenas de milissegundos)"
+  },
+  "nao_verificado": "Execução do programa Ladder no Wokwi (exige firmware OpenPLC para ESP32). Hardware físico."
+}

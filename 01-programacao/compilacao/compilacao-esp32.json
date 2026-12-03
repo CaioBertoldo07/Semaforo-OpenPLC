@@ -1,0 +1,31 @@
+{
+  "descricao": "Compilação do projeto Ladder para o ESP32 pelo OpenPLC Editor 4.4.0 instalado (CLI: --cli compile <projeto> --target \"ESP32-DOIT DEVKIT V1\").",
+  "data": "2026-12-03",
+  "pacote_de_placa": {
+    "id": "com.openplc.espressif",
+    "versao": "2.3.0",
+    "origem": "catálogo oficial https://api.autonomylogic.com/vpp-catalog/v1/catalog.json",
+    "sha256": "90ff99a8bf5feb3e8fa581195ec6f9552a19020d2b61f5e73527689acbe23cb3",
+    "sha256_confere_com_catalogo": true,
+    "assinatura": "verificada pelo próprio editor na instalação (packages install terminou com código 0)",
+    "nucleo_arduino": "esp32:esp32 3.3.10 (índice oficial da Espressif)"
+  },
+  "placa": "ESP32-DOIT DEVKIT V1 (FQBN esp32:esp32:esp32doit-devkit-v1)",
+  "mapeamento_de_pinos": {
+    "arquivo": "devices/pin-mapping.json",
+    "%QX0.0": "GPIO18", "%QX0.1": "GPIO19", "%QX0.2": "GPIO21",
+    "%QX0.3": "GPIO22", "%QX0.4": "GPIO23", "%QX0.5": "GPIO25",
+    "observacao": "O padrão do pacote para saídas digitais é GPIO 2, 4, 5, 12, 13, 14, 15, 16 (e 17-33 como entradas); o projeto substitui pelo mapeamento acima."
+  },
+  "resultado": {
+    "ok": true,
+    "codigo_de_saida": 0,
+    "mensagem": "Compilation complete",
+    "defines_gerados": ["#define PINMASK_DOUT 18, 19, 21, 22, 23, 25", "#define NUM_DISCRETE_OUTPUT 6", "#define NUM_DISCRETE_INPUT 0"],
+    "uso_de_memoria": "Sketch uses 910440 bytes (69%) of program storage space. Global variables use 47424 bytes (14%) of dynamic memory.",
+    "como_o_runtime_usa_o_mapa": "arduino.cpp gerado: digitalWrite(pinMask_DOUT[i], *bool_output[i/8][i%8]) — o índice i corresponde a %QX(i/8).(i%8)",
+    "firmware": "03-simulacao/wokwi/firmware-ladder/semaforo-ladder-esp32-doit.merged.bin (imagem completa da flash, 4 MB, sha256 a6155694fe9cda406ec74e59c4b3967dbd602e04baf041b3c1bade218492bf6c)"
+  },
+  "simulador_apos_a_mudanca": "O mesmo projeto (com a placa ESP32 selecionada) continua compilando para --target \"OpenPLC Simulator\": código de saída 0.",
+  "nao_executado": "Gravação (Upload) em um ESP32 físico."
+}

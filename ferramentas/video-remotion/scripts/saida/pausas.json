@@ -1,0 +1,81 @@
+{
+  "duracaoS": 244.32,
+  "limiar": 0.0163311158355586,
+  "pausas": [
+    {
+      "inicioS": 12.05,
+      "fimS": 13.05,
+      "duracaoS": 1
+    },
+    {
+      "inicioS": 25.1,
+      "fimS": 25.8,
+      "duracaoS": 0.7
+    },
+    {
+      "inicioS": 59.95,
+      "fimS": 60.7,
+      "duracaoS": 0.75
+    },
+    {
+      "inicioS": 62.45,
+      "fimS": 63.35,
+      "duracaoS": 0.9
+    },
+    {
+      "inicioS": 74.45,
+      "fimS": 75.2,
+      "duracaoS": 0.75
+    },
+    {
+      "inicioS": 79.75,
+      "fimS": 80.5,
+      "duracaoS": 0.75
+    },
+    {
+      "inicioS": 91.80000000000001,
+      "fimS": 92.65,
+      "duracaoS": 0.85
+    },
+    {
+      "inicioS": 101.05000000000001,
+      "fimS": 101.75,
+      "duracaoS": 0.7
+    },
+    {
+      "inicioS": 127.85000000000001,
+      "fimS": 128.9,
+      "duracaoS": 1.05
+    },
+    {
+      "inicioS": 137.95000000000002,
+      "fimS": 138.70000000000002,
+      "duracaoS": 0.75
+    },
+    {
+      "inicioS": 174.25,
+      "fimS": 175.25,
+      "duracaoS": 1
+    },
+    {
+      "inicioS": 180.20000000000002,
+      "fimS": 181.05,
+      "duracaoS": 0.85
+    },
+    {
+      "inicioS": 191.65,
+      "fimS": 192.95000000000002,
+      "duracaoS": 1.3
+    },
+    {
+      "inicioS": 217.35000000000002,
+      "fimS": 218.05,
+      "duracaoS": 0.7
+    },
+    {
+      "inicioS": 227.3,
+      "fimS": 228.35000000000002,
+      "duracaoS": 1.05
+    }
+  ]
+}

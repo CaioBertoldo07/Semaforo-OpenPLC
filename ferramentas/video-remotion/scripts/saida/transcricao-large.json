@@ -1,0 +1,3943 @@
+[
+  {
+    "text": "Olá,",
+    "startMs": 700,
+    "endMs": 1280,
+    "timestampMs": 990,
+    "confidence": null
+  },
+  {
+    "text": " eu",
+    "startMs": 1320,
+    "endMs": 1420,
+    "timestampMs": 1370,
+    "confidence": null
+  },
+  {
+    "text": " sou",
+    "startMs": 1420,
+    "endMs": 1580,
+    "timestampMs": 1500,
+    "confidence": null
+  },
+  {
+    "text": " Caio",
+    "startMs": 1580,
+    "endMs": 1900,
+    "timestampMs": 1740,
+    "confidence": null
+  },
+  {
+    "text": " Bertoldo",
+    "startMs": 1900,
+    "endMs": 2260,
+    "timestampMs": 2080,
+    "confidence": null
+  },
+  {
+    "text": " e",
+    "startMs": 2260,
+    "endMs": 2400,
+    "timestampMs": 2330,
+    "confidence": null
+  },
+  {
+    "text": " esse",
+    "startMs": 2400,
+    "endMs": 2480,
+    "timestampMs": 2440,
+    "confidence": null
+  },
+  {
+    "text": " é",
+    "startMs": 2480,
+    "endMs": 2560,
+    "timestampMs": 2520,
+    "confidence": null
+  },
+  {
+    "text": " meu",
+    "startMs": 2560,
+    "endMs": 2940,
+    "timestampMs": 2750,
+    "confidence": null
+  },
+  {
+    "text": " projeto",
+    "startMs": 2940,
+    "endMs": 3120,
+    "timestampMs": 3030,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 3120,
+    "endMs": 3260,
+    "timestampMs": 3190,
+    "confidence": null
+  },
+  {
+    "text": " automação",
+    "startMs": 3260,
+    "endMs": 3680,
+    "timestampMs": 3470,
+    "confidence": null
+  },
+  {
+    "text": " industrial",
+    "startMs": 3680,
+    "endMs": 4060,
+    "timestampMs": 3870,
+    "confidence": null
+  },
+  {
+    "text": " na",
+    "startMs": 4060,
+    "endMs": 4160,
+    "timestampMs": 4110,
+    "confidence": null
+  },
+  {
+    "text": " OEA.",
+    "startMs": 4160,
+    "endMs": 4320,
+    "timestampMs": 4240,
+    "confidence": null
+  },
+  {
+    "text": " Um",
+    "startMs": 4980,
+    "endMs": 5140,
+    "timestampMs": 5060,
+    "confidence": null
+  },
+  {
+    "text": " semáforo",
+    "startMs": 5140,
+    "endMs": 5580,
+    "timestampMs": 5360,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 5580,
+    "endMs": 5720,
+    "timestampMs": 5650,
+    "confidence": null
+  },
+  {
+    "text": " cruzamento",
+    "startMs": 5720,
+    "endMs": 6160,
+    "timestampMs": 5940,
+    "confidence": null
+  },
+  {
+    "text": " em",
+    "startMs": 6160,
+    "endMs": 6480,
+    "timestampMs": 6320,
+    "confidence": null
+  },
+  {
+    "text": " duas",
+    "startMs": 6480,
+    "endMs": 6740,
+    "timestampMs": 6610,
+    "confidence": null
+  },
+  {
+    "text": " ruas,",
+    "startMs": 6740,
+    "endMs": 7340,
+    "timestampMs": 7040,
+    "confidence": null
+  },
+  {
+    "text": " programado",
+    "startMs": 7580,
+    "endMs": 8000,
+    "timestampMs": 7790,
+    "confidence": null
+  },
+  {
+    "text": " em",
+    "startMs": 8000,
+    "endMs": 8140,
+    "timestampMs": 8070,
+    "confidence": null
+  },
+  {
+    "text": " LER,",
+    "startMs": 8140,
+    "endMs": 8440,
+    "timestampMs": 8290,
+    "confidence": null
+  },
+  {
+    "text": " no",
+    "startMs": 8820,
+    "endMs": 9540,
+    "timestampMs": 9180,
+    "confidence": null
+  },
+  {
+    "text": " Open",
+    "startMs": 9540,
+    "endMs": 9880,
+    "timestampMs": 9710,
+    "confidence": null
+  },
+  {
+    "text": " PLC",
+    "startMs": 9880,
+    "endMs": 10440,
+    "timestampMs": 10160,
+    "confidence": null
+  },
+  {
+    "text": " e",
+    "startMs": 10440,
+    "endMs": 10720,
+    "timestampMs": 10580,
+    "confidence": null
+  },
+  {
+    "text": " executado",
+    "startMs": 10720,
+    "endMs": 11180,
+    "timestampMs": 10950,
+    "confidence": null
+  },
+  {
+    "text": " em",
+    "startMs": 11180,
+    "endMs": 11300,
+    "timestampMs": 11240,
+    "confidence": null
+  },
+  {
+    "text": " UESP32.",
+    "startMs": 11300,
+    "endMs": 11860,
+    "timestampMs": 11580,
+    "confidence": null
+  },
+  {
+    "text": " Cada",
+    "startMs": 13520,
+    "endMs": 13860,
+    "timestampMs": 13690,
+    "confidence": null
+  },
+  {
+    "text": " rua,",
+    "startMs": 13860,
+    "endMs": 14100,
+    "timestampMs": 13980,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 14620,
+    "endMs": 14780,
+    "timestampMs": 14700,
+    "confidence": null
+  },
+  {
+    "text": " rua",
+    "startMs": 14780,
+    "endMs": 14940,
+    "timestampMs": 14860,
+    "confidence": null
+  },
+  {
+    "text": " A",
+    "startMs": 14940,
+    "endMs": 15060,
+    "timestampMs": 15000,
+    "confidence": null
+  },
+  {
+    "text": " e",
+    "startMs": 15060,
+    "endMs": 15120,
+    "timestampMs": 15090,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 15120,
+    "endMs": 15260,
+    "timestampMs": 15190,
+    "confidence": null
+  },
+  {
+    "text": " rua",
+    "startMs": 15260,
+    "endMs": 15440,
+    "timestampMs": 15350,
+    "confidence": null
+  },
+  {
+    "text": " B,",
+    "startMs": 15440,
+    "endMs": 15540,
+    "timestampMs": 15490,
+    "confidence": null
+  },
+  {
+    "text": " tem",
+    "startMs": 15660,
+    "endMs": 15760,
+    "timestampMs": 15710,
+    "confidence": null
+  },
+  {
+    "text": " um",
+    "startMs": 15760,
+    "endMs": 15920,
+    "timestampMs": 15840,
+    "confidence": null
+  },
+  {
+    "text": " semáforo",
+    "startMs": 15920,
+    "endMs": 16380,
+    "timestampMs": 16150,
+    "confidence": null
+  },
+  {
+    "text": " com",
+    "startMs": 16380,
+    "endMs": 16640,
+    "timestampMs": 16510,
+    "confidence": null
+  },
+  {
+    "text": " três",
+    "startMs": 16640,
+    "endMs": 16840,
+    "timestampMs": 16740,
+    "confidence": null
+  },
+  {
+    "text": " luzes,",
+    "startMs": 16840,
+    "endMs": 17280,
+    "timestampMs": 17060,
+    "confidence": null
+  },
+  {
+    "text": " vermelho,",
+    "startMs": 17580,
+    "endMs": 17920,
+    "timestampMs": 17750,
+    "confidence": null
+  },
+  {
+    "text": " amarelo",
+    "startMs": 18020,
+    "endMs": 18460,
+    "timestampMs": 18240,
+    "confidence": null
+  },
+  {
+    "text": " e",
+    "startMs": 18460,
+    "endMs": 18780,
+    "timestampMs": 18620,
+    "confidence": null
+  },
+  {
+    "text": " verde.",
+    "startMs": 18780,
+    "endMs": 18800,
+    "timestampMs": 18790,
+    "confidence": null
+  },
+  {
+    "text": " A",
+    "startMs": 19400,
+    "endMs": 19560,
+    "timestampMs": 19480,
+    "confidence": null
+  },
+  {
+    "text": " regra",
+    "startMs": 19560,
+    "endMs": 19820,
+    "timestampMs": 19690,
+    "confidence": null
+  },
+  {
+    "text": " mais",
+    "startMs": 19820,
+    "endMs": 20340,
+    "timestampMs": 20080,
+    "confidence": null
+  },
+  {
+    "text": " importante",
+    "startMs": 20340,
+    "endMs": 21060,
+    "timestampMs": 20700,
+    "confidence": null
+  },
+  {
+    "text": " é",
+    "startMs": 21060,
+    "endMs": 21140,
+    "timestampMs": 21100,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 21140,
+    "endMs": 21220,
+    "timestampMs": 21180,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 21220,
+    "endMs": 21600,
+    "timestampMs": 21410,
+    "confidence": null
+  },
+  {
+    "text": " segurança.",
+    "startMs": 21600,
+    "endMs": 21760,
+    "timestampMs": 21680,
+    "confidence": null
+  },
+  {
+    "text": " As",
+    "startMs": 22460,
+    "endMs": 22620,
+    "timestampMs": 22540,
+    "confidence": null
+  },
+  {
+    "text": " duas",
+    "startMs": 22620,
+    "endMs": 22860,
+    "timestampMs": 22740,
+    "confidence": null
+  },
+  {
+    "text": " ruas",
+    "startMs": 22860,
+    "endMs": 23260,
+    "timestampMs": 23060,
+    "confidence": null
+  },
+  {
+    "text": " nunca",
+    "startMs": 23260,
+    "endMs": 23600,
+    "timestampMs": 23430,
+    "confidence": null
+  },
+  {
+    "text": " podem",
+    "startMs": 23600,
+    "endMs": 23840,
+    "timestampMs": 23720,
+    "confidence": null
+  },
+  {
+    "text": " ter",
+    "startMs": 23840,
+    "endMs": 24180,
+    "timestampMs": 24010,
+    "confidence": null
+  },
+  {
+    "text": " verde",
+    "startMs": 24180,
+    "endMs": 24320,
+    "timestampMs": 24250,
+    "confidence": null
+  },
+  {
+    "text": " ou",
+    "startMs": 24340,
+    "endMs": 24480,
+    "timestampMs": 24410,
+    "confidence": null
+  },
+  {
+    "text": " amarelo",
+    "startMs": 24480,
+    "endMs": 24740,
+    "timestampMs": 24610,
+    "confidence": null
+  },
+  {
+    "text": " ao",
+    "startMs": 24740,
+    "endMs": 24880,
+    "timestampMs": 24810,
+    "confidence": null
+  },
+  {
+    "text": " mesmo",
+    "startMs": 24880,
+    "endMs": 25200,
+    "timestampMs": 25040,
+    "confidence": null
+  },
+  {
+    "text": " tempo.",
+    "startMs": 25200,
+    "endMs": 25480,
+    "timestampMs": 25340,
+    "confidence": null
+  },
+  {
+    "text": " E",
+    "startMs": 25880,
+    "endMs": 26060,
+    "timestampMs": 25970,
+    "confidence": null
+  },
+  {
+    "text": " antes",
+    "startMs": 26060,
+    "endMs": 26200,
+    "timestampMs": 26130,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 26200,
+    "endMs": 26400,
+    "timestampMs": 26300,
+    "confidence": null
+  },
+  {
+    "text": " liberar",
+    "startMs": 26400,
+    "endMs": 26680,
+    "timestampMs": 26540,
+    "confidence": null
+  },
+  {
+    "text": " uma",
+    "startMs": 26680,
+    "endMs": 26920,
+    "timestampMs": 26800,
+    "confidence": null
+  },
+  {
+    "text": " rua,",
+    "startMs": 26920,
+    "endMs": 27600,
+    "timestampMs": 27260,
+    "confidence": null
+  },
+  {
+    "text": " as",
+    "startMs": 27640,
+    "endMs": 27840,
+    "timestampMs": 27740,
+    "confidence": null
+  },
+  {
+    "text": " duas",
+    "startMs": 27840,
+    "endMs": 28180,
+    "timestampMs": 28010,
+    "confidence": null
+  },
+  {
+    "text": " ficam",
+    "startMs": 28180,
+    "endMs": 28940,
+    "timestampMs": 28560,
+    "confidence": null
+  },
+  {
+    "text": " um",
+    "startMs": 28940,
+    "endMs": 29340,
+    "timestampMs": 29140,
+    "confidence": null
+  },
+  {
+    "text": " segundo",
+    "startMs": 29340,
+    "endMs": 29480,
+    "timestampMs": 29410,
+    "confidence": null
+  },
+  {
+    "text": " no",
+    "startMs": 29480,
+    "endMs": 29640,
+    "timestampMs": 29560,
+    "confidence": null
+  },
+  {
+    "text": " vermelho.",
+    "startMs": 29640,
+    "endMs": 30060,
+    "timestampMs": 29850,
+    "confidence": null
+  },
+  {
+    "text": " O",
+    "startMs": 32180,
+    "endMs": 32460,
+    "timestampMs": 32320,
+    "confidence": null
+  },
+  {
+    "text": " ciclo",
+    "startMs": 32460,
+    "endMs": 32760,
+    "timestampMs": 32610,
+    "confidence": null
+  },
+  {
+    "text": " tem",
+    "startMs": 32760,
+    "endMs": 33140,
+    "timestampMs": 32950,
+    "confidence": null
+  },
+  {
+    "text": " seis",
+    "startMs": 33140,
+    "endMs": 33440,
+    "timestampMs": 33290,
+    "confidence": null
+  },
+  {
+    "text": " estados",
+    "startMs": 33440,
+    "endMs": 33800,
+    "timestampMs": 33620,
+    "confidence": null
+  },
+  {
+    "text": " e",
+    "startMs": 33800,
+    "endMs": 34000,
+    "timestampMs": 33900,
+    "confidence": null
+  },
+  {
+    "text": " dura",
+    "startMs": 34000,
+    "endMs": 34620,
+    "timestampMs": 34310,
+    "confidence": null
+  },
+  {
+    "text": " 23",
+    "startMs": 34620,
+    "endMs": 35200,
+    "timestampMs": 34910,
+    "confidence": null
+  },
+  {
+    "text": " segundos.",
+    "startMs": 35200,
+    "endMs": 35560,
+    "timestampMs": 35380,
+    "confidence": null
+  },
+  {
+    "text": " A",
+    "startMs": 35920,
+    "endMs": 36020,
+    "timestampMs": 35970,
+    "confidence": null
+  },
+  {
+    "text": " Rua",
+    "startMs": 36020,
+    "endMs": 36380,
+    "timestampMs": 36200,
+    "confidence": null
+  },
+  {
+    "text": " A",
+    "startMs": 36380,
+    "endMs": 37000,
+    "timestampMs": 36690,
+    "confidence": null
+  },
+  {
+    "text": " fica",
+    "startMs": 37000,
+    "endMs": 37420,
+    "timestampMs": 37210,
+    "confidence": null
+  },
+  {
+    "text": " verde",
+    "startMs": 37420,
+    "endMs": 37680,
+    "timestampMs": 37550,
+    "confidence": null
+  },
+  {
+    "text": " por",
+    "startMs": 37680,
+    "endMs": 37900,
+    "timestampMs": 37790,
+    "confidence": null
+  },
+  {
+    "text": " 10",
+    "startMs": 37900,
+    "endMs": 38380,
+    "timestampMs": 38140,
+    "confidence": null
+  },
+  {
+    "text": " segundos",
+    "startMs": 38380,
+    "endMs": 38620,
+    "timestampMs": 38500,
+    "confidence": null
+  },
+  {
+    "text": " e",
+    "startMs": 38620,
+    "endMs": 38820,
+    "timestampMs": 38720,
+    "confidence": null
+  },
+  {
+    "text": " amarela",
+    "startMs": 38820,
+    "endMs": 39240,
+    "timestampMs": 39030,
+    "confidence": null
+  },
+  {
+    "text": " por",
+    "startMs": 39240,
+    "endMs": 39500,
+    "timestampMs": 39370,
+    "confidence": null
+  },
+  {
+    "text": " 2.",
+    "startMs": 39500,
+    "endMs": 39800,
+    "timestampMs": 39650,
+    "confidence": null
+  },
+  {
+    "text": " Depois,",
+    "startMs": 40520,
+    "endMs": 41440,
+    "timestampMs": 40980,
+    "confidence": null
+  },
+  {
+    "text": " as",
+    "startMs": 41520,
+    "endMs": 41780,
+    "timestampMs": 41650,
+    "confidence": null
+  },
+  {
+    "text": " duas",
+    "startMs": 41780,
+    "endMs": 42040,
+    "timestampMs": 41910,
+    "confidence": null
+  },
+  {
+    "text": " ruas",
+    "startMs": 42040,
+    "endMs": 42320,
+    "timestampMs": 42180,
+    "confidence": null
+  },
+  {
+    "text": " ficam",
+    "startMs": 42320,
+    "endMs": 42620,
+    "timestampMs": 42470,
+    "confidence": null
+  },
+  {
+    "text": " vermelhas",
+    "startMs": 42620,
+    "endMs": 43080,
+    "timestampMs": 42850,
+    "confidence": null
+  },
+  {
+    "text": " por",
+    "startMs": 43080,
+    "endMs": 43200,
+    "timestampMs": 43140,
+    "confidence": null
+  },
+  {
+    "text": " um",
+    "startMs": 43200,
+    "endMs": 43620,
+    "timestampMs": 43410,
+    "confidence": null
+  },
+  {
+    "text": " segundo.",
+    "startMs": 43620,
+    "endMs": 43960,
+    "timestampMs": 43790,
+    "confidence": null
+  },
+  {
+    "text": " Então,",
+    "startMs": 44640,
+    "endMs": 45000,
+    "timestampMs": 44820,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 45060,
+    "endMs": 45140,
+    "timestampMs": 45100,
+    "confidence": null
+  },
+  {
+    "text": " Rua",
+    "startMs": 45140,
+    "endMs": 45360,
+    "timestampMs": 45250,
+    "confidence": null
+  },
+  {
+    "text": " B",
+    "startMs": 45360,
+    "endMs": 45640,
+    "timestampMs": 45500,
+    "confidence": null
+  },
+  {
+    "text": " fica",
+    "startMs": 45640,
+    "endMs": 45940,
+    "timestampMs": 45790,
+    "confidence": null
+  },
+  {
+    "text": " verde",
+    "startMs": 45940,
+    "endMs": 46200,
+    "timestampMs": 46070,
+    "confidence": null
+  },
+  {
+    "text": " por",
+    "startMs": 46200,
+    "endMs": 46480,
+    "timestampMs": 46340,
+    "confidence": null
+  },
+  {
+    "text": " 7",
+    "startMs": 46480,
+    "endMs": 47000,
+    "timestampMs": 46740,
+    "confidence": null
+  },
+  {
+    "text": " segundos,",
+    "startMs": 47000,
+    "endMs": 47400,
+    "timestampMs": 47200,
+    "confidence": null
+  },
+  {
+    "text": " amarela",
+    "startMs": 47700,
+    "endMs": 48200,
+    "timestampMs": 47950,
+    "confidence": null
+  },
+  {
+    "text": " por",
+    "startMs": 48200,
+    "endMs": 48500,
+    "timestampMs": 48350,
+    "confidence": null
+  },
+  {
+    "text": " 2,",
+    "startMs": 48500,
+    "endMs": 48580,
+    "timestampMs": 48540,
+    "confidence": null
+  },
+  {
+    "text": " e",
+    "startMs": 49180,
+    "endMs": 49340,
+    "timestampMs": 49260,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 49340,
+    "endMs": 50120,
+    "timestampMs": 49730,
+    "confidence": null
+  },
+  {
+    "text": " novo",
+    "startMs": 50120,
+    "endMs": 50420,
+    "timestampMs": 50270,
+    "confidence": null
+  },
+  {
+    "text": " vermelho",
+    "startMs": 50420,
+    "endMs": 51580,
+    "timestampMs": 51000,
+    "confidence": null
+  },
+  {
+    "text": " nas",
+    "startMs": 51580,
+    "endMs": 51800,
+    "timestampMs": 51690,
+    "confidence": null
+  },
+  {
+    "text": " duas",
+    "startMs": 51800,
+    "endMs": 52080,
+    "timestampMs": 51940,
+    "confidence": null
+  },
+  {
+    "text": " por",
+    "startMs": 52080,
+    "endMs": 52200,
+    "timestampMs": 52140,
+    "confidence": null
+  },
+  {
+    "text": " um",
+    "startMs": 52200,
+    "endMs": 52560,
+    "timestampMs": 52380,
+    "confidence": null
+  },
+  {
+    "text": " segundo.",
+    "startMs": 52580,
+    "endMs": 52680,
+    "timestampMs": 52630,
+    "confidence": null
+  },
+  {
+    "text": " E",
+    "startMs": 53300,
+    "endMs": 53380,
+    "timestampMs": 53340,
+    "confidence": null
+  },
+  {
+    "text": " o",
+    "startMs": 53380,
+    "endMs": 53600,
+    "timestampMs": 53490,
+    "confidence": null
+  },
+  {
+    "text": " ciclo",
+    "startMs": 53600,
+    "endMs": 53840,
+    "timestampMs": 53720,
+    "confidence": null
+  },
+  {
+    "text": " recomeça.",
+    "startMs": 53840,
+    "endMs": 54240,
+    "timestampMs": 54040,
+    "confidence": null
+  },
+  {
+    "text": " Quando",
+    "startMs": 54880,
+    "endMs": 55000,
+    "timestampMs": 54940,
+    "confidence": null
+  },
+  {
+    "text": " o",
+    "startMs": 55000,
+    "endMs": 55240,
+    "timestampMs": 55120,
+    "confidence": null
+  },
+  {
+    "text": " CLP",
+    "startMs": 55240,
+    "endMs": 55680,
+    "timestampMs": 55460,
+    "confidence": null
+  },
+  {
+    "text": " liga,",
+    "startMs": 55680,
+    "endMs": 56080,
+    "timestampMs": 55880,
+    "confidence": null
+  },
+  {
+    "text": " existe",
+    "startMs": 56960,
+    "endMs": 57320,
+    "timestampMs": 57140,
+    "confidence": null
+  },
+  {
+    "text": " ainda",
+    "startMs": 57320,
+    "endMs": 57680,
+    "timestampMs": 57500,
+    "confidence": null
+  },
+  {
+    "text": " o",
+    "startMs": 57680,
+    "endMs": 57920,
+    "timestampMs": 57800,
+    "confidence": null
+  },
+  {
+    "text": " estado",
+    "startMs": 57920,
+    "endMs": 58320,
+    "timestampMs": 58120,
+    "confidence": null
+  },
+  {
+    "text": " zero,",
+    "startMs": 58320,
+    "endMs": 58340,
+    "timestampMs": 58330,
+    "confidence": null
+  },
+  {
+    "text": " um",
+    "startMs": 58760,
+    "endMs": 59140,
+    "timestampMs": 58950,
+    "confidence": null
+  },
+  {
+    "text": " segundo",
+    "startMs": 59140,
+    "endMs": 59300,
+    "timestampMs": 59220,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 59300,
+    "endMs": 59540,
+    "timestampMs": 59420,
+    "confidence": null
+  },
+  {
+    "text": " vermelho",
+    "startMs": 59540,
+    "endMs": 60880,
+    "timestampMs": 60210,
+    "confidence": null
+  },
+  {
+    "text": " nas",
+    "startMs": 60880,
+    "endMs": 61100,
+    "timestampMs": 60990,
+    "confidence": null
+  },
+  {
+    "text": " duas",
+    "startMs": 61100,
+    "endMs": 61360,
+    "timestampMs": 61230,
+    "confidence": null
+  },
+  {
+    "text": " ruas",
+    "startMs": 61360,
+    "endMs": 61640,
+    "timestampMs": 61500,
+    "confidence": null
+  },
+  {
+    "text": " antes",
+    "startMs": 61640,
+    "endMs": 61780,
+    "timestampMs": 61710,
+    "confidence": null
+  },
+  {
+    "text": " do",
+    "startMs": 61780,
+    "endMs": 62020,
+    "timestampMs": 61900,
+    "confidence": null
+  },
+  {
+    "text": " primeiro",
+    "startMs": 62020,
+    "endMs": 62400,
+    "timestampMs": 62210,
+    "confidence": null
+  },
+  {
+    "text": " verde.",
+    "startMs": 62400,
+    "endMs": 62440,
+    "timestampMs": 62420,
+    "confidence": null
+  },
+  {
+    "text": " O",
+    "startMs": 64220,
+    "endMs": 64560,
+    "timestampMs": 64390,
+    "confidence": null
+  },
+  {
+    "text": " programa",
+    "startMs": 64560,
+    "endMs": 64840,
+    "timestampMs": 64700,
+    "confidence": null
+  },
+  {
+    "text": " tem",
+    "startMs": 64840,
+    "endMs": 65540,
+    "timestampMs": 65190,
+    "confidence": null
+  },
+  {
+    "text": " 33",
+    "startMs": 65540,
+    "endMs": 66460,
+    "timestampMs": 66000,
+    "confidence": null
+  },
+  {
+    "text": " redes",
+    "startMs": 66460,
+    "endMs": 66840,
+    "timestampMs": 66650,
+    "confidence": null
+  },
+  {
+    "text": " letters,",
+    "startMs": 66840,
+    "endMs": 67020,
+    "timestampMs": 66930,
+    "confidence": null
+  },
+  {
+    "text": " organizadas",
+    "startMs": 67540,
+    "endMs": 68520,
+    "timestampMs": 68030,
+    "confidence": null
+  },
+  {
+    "text": " em",
+    "startMs": 68520,
+    "endMs": 68760,
+    "timestampMs": 68640,
+    "confidence": null
+  },
+  {
+    "text": " 6",
+    "startMs": 68760,
+    "endMs": 69200,
+    "timestampMs": 68980,
+    "confidence": null
+  },
+  {
+    "text": " grupos,",
+    "startMs": 69200,
+    "endMs": 69460,
+    "timestampMs": 69330,
+    "confidence": null
+  },
+  {
+    "text": " na",
+    "startMs": 69700,
+    "endMs": 69980,
+    "timestampMs": 69840,
+    "confidence": null
+  },
+  {
+    "text": " ordem",
+    "startMs": 69980,
+    "endMs": 70280,
+    "timestampMs": 70130,
+    "confidence": null
+  },
+  {
+    "text": " em",
+    "startMs": 70280,
+    "endMs": 70400,
+    "timestampMs": 70340,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 70400,
+    "endMs": 70520,
+    "timestampMs": 70460,
+    "confidence": null
+  },
+  {
+    "text": " o",
+    "startMs": 70520,
+    "endMs": 70760,
+    "timestampMs": 70640,
+    "confidence": null
+  },
+  {
+    "text": " CLP",
+    "startMs": 70760,
+    "endMs": 71180,
+    "timestampMs": 70970,
+    "confidence": null
+  },
+  {
+    "text": " executa.",
+    "startMs": 71180,
+    "endMs": 71600,
+    "timestampMs": 71390,
+    "confidence": null
+  },
+  {
+    "text": " Uma",
+    "startMs": 72160,
+    "endMs": 72400,
+    "timestampMs": 72280,
+    "confidence": null
+  },
+  {
+    "text": " variável",
+    "startMs": 72400,
+    "endMs": 72860,
+    "timestampMs": 72630,
+    "confidence": null
+  },
+  {
+    "text": " inteira,",
+    "startMs": 72860,
+    "endMs": 73200,
+    "timestampMs": 73030,
+    "confidence": null
+  },
+  {
+    "text": " chamada",
+    "startMs": 73500,
+    "endMs": 74220,
+    "timestampMs": 73860,
+    "confidence": null
+  },
+  {
+    "text": " estado,",
+    "startMs": 74220,
+    "endMs": 75100,
+    "timestampMs": 74660,
+    "confidence": null
+  },
+  {
+    "text": " guarda",
+    "startMs": 75440,
+    "endMs": 76140,
+    "timestampMs": 75790,
+    "confidence": null
+  },
+  {
+    "text": " em",
+    "startMs": 76140,
+    "endMs": 76740,
+    "timestampMs": 76440,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 76740,
+    "endMs": 78760,
+    "timestampMs": 77750,
+    "confidence": null
+  },
+  {
+    "text": " passa",
+    "startMs": 78760,
+    "endMs": 78960,
+    "timestampMs": 78860,
+    "confidence": null
+  },
+  {
+    "text": " o",
+    "startMs": 78960,
+    "endMs": 79140,
+    "timestampMs": 79050,
+    "confidence": null
+  },
+  {
+    "text": " semáforo",
+    "startMs": 79140,
+    "endMs": 79660,
+    "timestampMs": 79400,
+    "confidence": null
+  },
+  {
+    "text": " está.",
+    "startMs": 79660,
+    "endMs": 79680,
+    "timestampMs": 79670,
+    "confidence": null
+  },
+  {
+    "text": " Comparadores",
+    "startMs": 81000,
+    "endMs": 81800,
+    "timestampMs": 81400,
+    "confidence": null
+  },
+  {
+    "text": " transformam",
+    "startMs": 81800,
+    "endMs": 82160,
+    "timestampMs": 81980,
+    "confidence": null
+  },
+  {
+    "text": " esses",
+    "startMs": 82160,
+    "endMs": 82460,
+    "timestampMs": 82310,
+    "confidence": null
+  },
+  {
+    "text": " números",
+    "startMs": 82460,
+    "endMs": 82840,
+    "timestampMs": 82650,
+    "confidence": null
+  },
+  {
+    "text": " em",
+    "startMs": 82840,
+    "endMs": 83220,
+    "timestampMs": 83030,
+    "confidence": null
+  },
+  {
+    "text": " bits,",
+    "startMs": 83220,
+    "endMs": 83500,
+    "timestampMs": 83360,
+    "confidence": null
+  },
+  {
+    "text": " esse",
+    "startMs": 83740,
+    "endMs": 83940,
+    "timestampMs": 83840,
+    "confidence": null
+  },
+  {
+    "text": " número",
+    "startMs": 83940,
+    "endMs": 84100,
+    "timestampMs": 84020,
+    "confidence": null
+  },
+  {
+    "text": " em",
+    "startMs": 84100,
+    "endMs": 84420,
+    "timestampMs": 84260,
+    "confidence": null
+  },
+  {
+    "text": " bits,",
+    "startMs": 84420,
+    "endMs": 84640,
+    "timestampMs": 84530,
+    "confidence": null
+  },
+  {
+    "text": " e",
+    "startMs": 85440,
+    "endMs": 85840,
+    "timestampMs": 85640,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 85840,
+    "endMs": 86360,
+    "timestampMs": 86100,
+    "confidence": null
+  },
+  {
+    "text": " E0",
+    "startMs": 86360,
+    "endMs": 87040,
+    "timestampMs": 86700,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 87040,
+    "endMs": 87300,
+    "timestampMs": 87170,
+    "confidence": null
+  },
+  {
+    "text": " E6,",
+    "startMs": 87300,
+    "endMs": 88100,
+    "timestampMs": 87700,
+    "confidence": null
+  },
+  {
+    "text": " assim",
+    "startMs": 88600,
+    "endMs": 89260,
+    "timestampMs": 88930,
+    "confidence": null
+  },
+  {
+    "text": " só",
+    "startMs": 89260,
+    "endMs": 89400,
+    "timestampMs": 89330,
+    "confidence": null
+  },
+  {
+    "text": " um",
+    "startMs": 89400,
+    "endMs": 89600,
+    "timestampMs": 89500,
+    "confidence": null
+  },
+  {
+    "text": " estado",
+    "startMs": 89600,
+    "endMs": 90040,
+    "timestampMs": 89820,
+    "confidence": null
+  },
+  {
+    "text": " pode",
+    "startMs": 90040,
+    "endMs": 90840,
+    "timestampMs": 90440,
+    "confidence": null
+  },
+  {
+    "text": " estar",
+    "startMs": 90840,
+    "endMs": 91040,
+    "timestampMs": 90940,
+    "confidence": null
+  },
+  {
+    "text": " ativo",
+    "startMs": 91040,
+    "endMs": 91440,
+    "timestampMs": 91240,
+    "confidence": null
+  },
+  {
+    "text": " por",
+    "startMs": 91440,
+    "endMs": 91680,
+    "timestampMs": 91560,
+    "confidence": null
+  },
+  {
+    "text": " vez.",
+    "startMs": 91680,
+    "endMs": 91720,
+    "timestampMs": 91700,
+    "confidence": null
+  },
+  {
+    "text": " Cada",
+    "startMs": 93060,
+    "endMs": 93340,
+    "timestampMs": 93200,
+    "confidence": null
+  },
+  {
+    "text": " estado",
+    "startMs": 93340,
+    "endMs": 93580,
+    "timestampMs": 93460,
+    "confidence": null
+  },
+  {
+    "text": " tem",
+    "startMs": 93580,
+    "endMs": 93700,
+    "timestampMs": 93640,
+    "confidence": null
+  },
+  {
+    "text": " o",
+    "startMs": 93700,
+    "endMs": 93760,
+    "timestampMs": 93730,
+    "confidence": null
+  },
+  {
+    "text": " seu",
+    "startMs": 93760,
+    "endMs": 93980,
+    "timestampMs": 93870,
+    "confidence": null
+  },
+  {
+    "text": " temporizador,",
+    "startMs": 93980,
+    "endMs": 94660,
+    "timestampMs": 94320,
+    "confidence": null
+  },
+  {
+    "text": " com",
+    "startMs": 95340,
+    "endMs": 95460,
+    "timestampMs": 95400,
+    "confidence": null
+  },
+  {
+    "text": " o",
+    "startMs": 95460,
+    "endMs": 95540,
+    "timestampMs": 95500,
+    "confidence": null
+  },
+  {
+    "text": " seu",
+    "startMs": 95540,
+    "endMs": 95800,
+    "timestampMs": 95670,
+    "confidence": null
+  },
+  {
+    "text": " próprio",
+    "startMs": 95800,
+    "endMs": 96100,
+    "timestampMs": 95950,
+    "confidence": null
+  },
+  {
+    "text": " tempo.",
+    "startMs": 96100,
+    "endMs": 96160,
+    "timestampMs": 96130,
+    "confidence": null
+  },
+  {
+    "text": " Quando",
+    "startMs": 96860,
+    "endMs": 96960,
+    "timestampMs": 96910,
+    "confidence": null
+  },
+  {
+    "text": " o",
+    "startMs": 96960,
+    "endMs": 97080,
+    "timestampMs": 97020,
+    "confidence": null
+  },
+  {
+    "text": " tempo",
+    "startMs": 97080,
+    "endMs": 97520,
+    "timestampMs": 97300,
+    "confidence": null
+  },
+  {
+    "text": " acaba,",
+    "startMs": 97520,
+    "endMs": 97920,
+    "timestampMs": 97720,
+    "confidence": null
+  },
+  {
+    "text": " o",
+    "startMs": 98160,
+    "endMs": 98360,
+    "timestampMs": 98260,
+    "confidence": null
+  },
+  {
+    "text": " bloco",
+    "startMs": 98360,
+    "endMs": 99000,
+    "timestampMs": 98680,
+    "confidence": null
+  },
+  {
+    "text": " move,",
+    "startMs": 99000,
+    "endMs": 99300,
+    "timestampMs": 99150,
+    "confidence": null
+  },
+  {
+    "text": " grava",
+    "startMs": 99900,
+    "endMs": 100300,
+    "timestampMs": 100100,
+    "confidence": null
+  },
+  {
+    "text": " o",
+    "startMs": 100300,
+    "endMs": 100560,
+    "timestampMs": 100430,
+    "confidence": null
+  },
+  {
+    "text": " próximo",
+    "startMs": 100560,
+    "endMs": 100960,
+    "timestampMs": 100760,
+    "confidence": null
+  },
+  {
+    "text": " estado.",
+    "startMs": 100960,
+    "endMs": 101000,
+    "timestampMs": 100980,
+    "confidence": null
+  },
+  {
+    "text": " Antes",
+    "startMs": 102120,
+    "endMs": 102280,
+    "timestampMs": 102200,
+    "confidence": null
+  },
+  {
+    "text": " das",
+    "startMs": 102280,
+    "endMs": 102480,
+    "timestampMs": 102380,
+    "confidence": null
+  },
+  {
+    "text": " saídas,",
+    "startMs": 102480,
+    "endMs": 102880,
+    "timestampMs": 102680,
+    "confidence": null
+  },
+  {
+    "text": " o",
+    "startMs": 102940,
+    "endMs": 103180,
+    "timestampMs": 103060,
+    "confidence": null
+  },
+  {
+    "text": " programa",
+    "startMs": 103180,
+    "endMs": 103560,
+    "timestampMs": 103370,
+    "confidence": null
+  },
+  {
+    "text": " calcula",
+    "startMs": 103560,
+    "endMs": 103940,
+    "timestampMs": 103750,
+    "confidence": null
+  },
+  {
+    "text": " as",
+    "startMs": 103940,
+    "endMs": 104140,
+    "timestampMs": 104040,
+    "confidence": null
+  },
+  {
+    "text": " permissões",
+    "startMs": 104140,
+    "endMs": 104680,
+    "timestampMs": 104410,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 104680,
+    "endMs": 105120,
+    "timestampMs": 104900,
+    "confidence": null
+  },
+  {
+    "text": " intertravamento.",
+    "startMs": 105120,
+    "endMs": 105760,
+    "timestampMs": 105440,
+    "confidence": null
+  },
+  {
+    "text": " O",
+    "startMs": 106560,
+    "endMs": 106840,
+    "timestampMs": 106700,
+    "confidence": null
+  },
+  {
+    "text": " verde",
+    "startMs": 106840,
+    "endMs": 107000,
+    "timestampMs": 106920,
+    "confidence": null
+  },
+  {
+    "text": " da",
+    "startMs": 107000,
+    "endMs": 107200,
+    "timestampMs": 107100,
+    "confidence": null
+  },
+  {
+    "text": " rua",
+    "startMs": 107200,
+    "endMs": 107440,
+    "timestampMs": 107320,
+    "confidence": null
+  },
+  {
+    "text": " A",
+    "startMs": 107440,
+    "endMs": 107780,
+    "timestampMs": 107610,
+    "confidence": null
+  },
+  {
+    "text": " só",
+    "startMs": 107780,
+    "endMs": 107900,
+    "timestampMs": 107840,
+    "confidence": null
+  },
+  {
+    "text": " é",
+    "startMs": 107900,
+    "endMs": 108100,
+    "timestampMs": 108000,
+    "confidence": null
+  },
+  {
+    "text": " liberado",
+    "startMs": 108100,
+    "endMs": 108520,
+    "timestampMs": 108310,
+    "confidence": null
+  },
+  {
+    "text": " se",
+    "startMs": 108520,
+    "endMs": 108580,
+    "timestampMs": 108550,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 108580,
+    "endMs": 108760,
+    "timestampMs": 108670,
+    "confidence": null
+  },
+  {
+    "text": " rua",
+    "startMs": 108760,
+    "endMs": 108940,
+    "timestampMs": 108850,
+    "confidence": null
+  },
+  {
+    "text": " B",
+    "startMs": 108940,
+    "endMs": 109160,
+    "timestampMs": 109050,
+    "confidence": null
+  },
+  {
+    "text": " não",
+    "startMs": 109160,
+    "endMs": 109480,
+    "timestampMs": 109320,
+    "confidence": null
+  },
+  {
+    "text": " estiver",
+    "startMs": 109480,
+    "endMs": 109920,
+    "timestampMs": 109700,
+    "confidence": null
+  },
+  {
+    "text": " em",
+    "startMs": 109920,
+    "endMs": 110340,
+    "timestampMs": 110130,
+    "confidence": null
+  },
+  {
+    "text": " verde",
+    "startMs": 110340,
+    "endMs": 110940,
+    "timestampMs": 110640,
+    "confidence": null
+  },
+  {
+    "text": " nem",
+    "startMs": 110940,
+    "endMs": 111200,
+    "timestampMs": 111070,
+    "confidence": null
+  },
+  {
+    "text": " amarelo,",
+    "startMs": 111200,
+    "endMs": 111620,
+    "timestampMs": 111410,
+    "confidence": null
+  },
+  {
+    "text": " e",
+    "startMs": 111680,
+    "endMs": 111920,
+    "timestampMs": 111800,
+    "confidence": null
+  },
+  {
+    "text": " vice",
+    "startMs": 111920,
+    "endMs": 112040,
+    "timestampMs": 111980,
+    "confidence": null
+  },
+  {
+    "text": "-versa.",
+    "startMs": 112040,
+    "endMs": 112300,
+    "timestampMs": 112170,
+    "confidence": null
+  },
+  {
+    "text": " Se",
+    "startMs": 112860,
+    "endMs": 113380,
+    "timestampMs": 113120,
+    "confidence": null
+  },
+  {
+    "text": " estado",
+    "startMs": 113380,
+    "endMs": 113700,
+    "timestampMs": 113540,
+    "confidence": null
+  },
+  {
+    "text": " tiver",
+    "startMs": 113700,
+    "endMs": 113860,
+    "timestampMs": 113780,
+    "confidence": null
+  },
+  {
+    "text": " um",
+    "startMs": 113860,
+    "endMs": 114080,
+    "timestampMs": 113970,
+    "confidence": null
+  },
+  {
+    "text": " valor",
+    "startMs": 114080,
+    "endMs": 114320,
+    "timestampMs": 114200,
+    "confidence": null
+  },
+  {
+    "text": " inválido,",
+    "startMs": 114320,
+    "endMs": 114720,
+    "timestampMs": 114520,
+    "confidence": null
+  },
+  {
+    "text": " o",
+    "startMs": 114800,
+    "endMs": 115040,
+    "timestampMs": 114920,
+    "confidence": null
+  },
+  {
+    "text": " programa",
+    "startMs": 115040,
+    "endMs": 115500,
+    "timestampMs": 115270,
+    "confidence": null
+  },
+  {
+    "text": " volta",
+    "startMs": 115500,
+    "endMs": 115780,
+    "timestampMs": 115640,
+    "confidence": null
+  },
+  {
+    "text": " para",
+    "startMs": 115780,
+    "endMs": 115880,
+    "timestampMs": 115830,
+    "confidence": null
+  },
+  {
+    "text": " o",
+    "startMs": 115880,
+    "endMs": 116060,
+    "timestampMs": 115970,
+    "confidence": null
+  },
+  {
+    "text": " estado",
+    "startMs": 116060,
+    "endMs": 116380,
+    "timestampMs": 116220,
+    "confidence": null
+  },
+  {
+    "text": " zero.",
+    "startMs": 116380,
+    "endMs": 116400,
+    "timestampMs": 116390,
+    "confidence": null
+  },
+  {
+    "text": " Por",
+    "startMs": 117280,
+    "endMs": 117560,
+    "timestampMs": 117420,
+    "confidence": null
+  },
+  {
+    "text": " último,",
+    "startMs": 117560,
+    "endMs": 117740,
+    "timestampMs": 117650,
+    "confidence": null
+  },
+  {
+    "text": " as",
+    "startMs": 117940,
+    "endMs": 118140,
+    "timestampMs": 118040,
+    "confidence": null
+  },
+  {
+    "text": " saídas.",
+    "startMs": 118140,
+    "endMs": 118920,
+    "timestampMs": 118530,
+    "confidence": null
+  },
+  {
+    "text": " O",
+    "startMs": 120420,
+    "endMs": 120620,
+    "timestampMs": 120520,
+    "confidence": null
+  },
+  {
+    "text": " vermelho",
+    "startMs": 120620,
+    "endMs": 121200,
+    "timestampMs": 120910,
+    "confidence": null
+  },
+  {
+    "text": " acende",
+    "startMs": 121200,
+    "endMs": 121740,
+    "timestampMs": 121470,
+    "confidence": null
+  },
+  {
+    "text": " sempre",
+    "startMs": 121740,
+    "endMs": 121960,
+    "timestampMs": 121850,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 121960,
+    "endMs": 122120,
+    "timestampMs": 122040,
+    "confidence": null
+  },
+  {
+    "text": " não",
+    "startMs": 122120,
+    "endMs": 122340,
+    "timestampMs": 122230,
+    "confidence": null
+  },
+  {
+    "text": " houver",
+    "startMs": 122340,
+    "endMs": 122740,
+    "timestampMs": 122540,
+    "confidence": null
+  },
+  {
+    "text": " verde",
+    "startMs": 122740,
+    "endMs": 122900,
+    "timestampMs": 122820,
+    "confidence": null
+  },
+  {
+    "text": " nem",
+    "startMs": 122900,
+    "endMs": 123100,
+    "timestampMs": 123000,
+    "confidence": null
+  },
+  {
+    "text": " amarelo.",
+    "startMs": 123100,
+    "endMs": 123380,
+    "timestampMs": 123240,
+    "confidence": null
+  },
+  {
+    "text": " Ou",
+    "startMs": 123880,
+    "endMs": 124200,
+    "timestampMs": 124040,
+    "confidence": null
+  },
+  {
+    "text": " seja,",
+    "startMs": 124200,
+    "endMs": 124820,
+    "timestampMs": 124510,
+    "confidence": null
+  },
+  {
+    "text": " em",
+    "startMs": 125000,
+    "endMs": 125180,
+    "timestampMs": 125090,
+    "confidence": null
+  },
+  {
+    "text": " qualquer",
+    "startMs": 125180,
+    "endMs": 125500,
+    "timestampMs": 125340,
+    "confidence": null
+  },
+  {
+    "text": " situação",
+    "startMs": 125500,
+    "endMs": 125880,
+    "timestampMs": 125690,
+    "confidence": null
+  },
+  {
+    "text": " não",
+    "startMs": 125880,
+    "endMs": 126140,
+    "timestampMs": 126010,
+    "confidence": null
+  },
+  {
+    "text": " prevista,",
+    "startMs": 126140,
+    "endMs": 126540,
+    "timestampMs": 126340,
+    "confidence": null
+  },
+  {
+    "text": " o",
+    "startMs": 126660,
+    "endMs": 126820,
+    "timestampMs": 126740,
+    "confidence": null
+  },
+  {
+    "text": " semáforo",
+    "startMs": 126820,
+    "endMs": 127340,
+    "timestampMs": 127080,
+    "confidence": null
+  },
+  {
+    "text": " fica",
+    "startMs": 127340,
+    "endMs": 127460,
+    "timestampMs": 127400,
+    "confidence": null
+  },
+  {
+    "text": " no",
+    "startMs": 127460,
+    "endMs": 127680,
+    "timestampMs": 127570,
+    "confidence": null
+  },
+  {
+    "text": " vermelho.",
+    "startMs": 127680,
+    "endMs": 128000,
+    "timestampMs": 127840,
+    "confidence": null
+  },
+  {
+    "text": " No",
+    "startMs": 129060,
+    "endMs": 129380,
+    "timestampMs": 129220,
+    "confidence": null
+  },
+  {
+    "text": " circuito,",
+    "startMs": 129380,
+    "endMs": 129880,
+    "timestampMs": 129630,
+    "confidence": null
+  },
+  {
+    "text": " as",
+    "startMs": 130180,
+    "endMs": 130420,
+    "timestampMs": 130300,
+    "confidence": null
+  },
+  {
+    "text": " seis",
+    "startMs": 130420,
+    "endMs": 130560,
+    "timestampMs": 130490,
+    "confidence": null
+  },
+  {
+    "text": " lâmpadas",
+    "startMs": 130560,
+    "endMs": 131000,
+    "timestampMs": 130780,
+    "confidence": null
+  },
+  {
+    "text": " são",
+    "startMs": 131000,
+    "endMs": 131300,
+    "timestampMs": 131150,
+    "confidence": null
+  },
+  {
+    "text": " LEDs",
+    "startMs": 131300,
+    "endMs": 131580,
+    "timestampMs": 131440,
+    "confidence": null
+  },
+  {
+    "text": " ligadas",
+    "startMs": 131580,
+    "endMs": 131980,
+    "timestampMs": 131780,
+    "confidence": null
+  },
+  {
+    "text": " às",
+    "startMs": 131980,
+    "endMs": 132160,
+    "timestampMs": 132070,
+    "confidence": null
+  },
+  {
+    "text": " saídas",
+    "startMs": 132160,
+    "endMs": 132800,
+    "timestampMs": 132480,
+    "confidence": null
+  },
+  {
+    "text": " QX0",
+    "startMs": 132800,
+    "endMs": 133540,
+    "timestampMs": 133170,
+    "confidence": null
+  },
+  {
+    "text": " do",
+    "startMs": 133540,
+    "endMs": 133780,
+    "timestampMs": 133660,
+    "confidence": null
+  },
+  {
+    "text": " ponto",
+    "startMs": 133780,
+    "endMs": 136480,
+    "timestampMs": 135130,
+    "confidence": null
+  },
+  {
+    "text": " 0",
+    "startMs": 136480,
+    "endMs": 136960,
+    "timestampMs": 136720,
+    "confidence": null
+  },
+  {
+    "text": " até",
+    "startMs": 136960,
+    "endMs": 137380,
+    "timestampMs": 137170,
+    "confidence": null
+  },
+  {
+    "text": " 0",
+    "startMs": 137380,
+    "endMs": 137600,
+    "timestampMs": 137490,
+    "confidence": null
+  },
+  {
+    "text": ".5.",
+    "startMs": 137600,
+    "endMs": 138000,
+    "timestampMs": 137800,
+    "confidence": null
+  },
+  {
+    "text": " Elas",
+    "startMs": 139480,
+    "endMs": 139980,
+    "timestampMs": 139730,
+    "confidence": null
+  },
+  {
+    "text": " correspondem",
+    "startMs": 139980,
+    "endMs": 140640,
+    "timestampMs": 140310,
+    "confidence": null
+  },
+  {
+    "text": " aos",
+    "startMs": 140640,
+    "endMs": 140960,
+    "timestampMs": 140800,
+    "confidence": null
+  },
+  {
+    "text": " GPIOs",
+    "startMs": 140960,
+    "endMs": 142260,
+    "timestampMs": 141610,
+    "confidence": null
+  },
+  {
+    "text": " 18,",
+    "startMs": 142260,
+    "endMs": 142440,
+    "timestampMs": 142350,
+    "confidence": null
+  },
+  {
+    "text": " 19,",
+    "startMs": 142680,
+    "endMs": 143120,
+    "timestampMs": 142900,
+    "confidence": null
+  },
+  {
+    "text": " 20",
+    "startMs": 143500,
+    "endMs": 144300,
+    "timestampMs": 143900,
+    "confidence": null
+  },
+  {
+    "text": " e",
+    "startMs": 144300,
+    "endMs": 144520,
+    "timestampMs": 144410,
+    "confidence": null
+  },
+  {
+    "text": " 1,",
+    "startMs": 144520,
+    "endMs": 144720,
+    "timestampMs": 144620,
+    "confidence": null
+  },
+  {
+    "text": " 22,",
+    "startMs": 145100,
+    "endMs": 145520,
+    "timestampMs": 145310,
+    "confidence": null
+  },
+  {
+    "text": " 23",
+    "startMs": 146020,
+    "endMs": 146260,
+    "timestampMs": 146140,
+    "confidence": null
+  },
+  {
+    "text": " e",
+    "startMs": 146260,
+    "endMs": 146720,
+    "timestampMs": 146490,
+    "confidence": null
+  },
+  {
+    "text": " 25",
+    "startMs": 146720,
+    "endMs": 146880,
+    "timestampMs": 146800,
+    "confidence": null
+  },
+  {
+    "text": " do",
+    "startMs": 146880,
+    "endMs": 147040,
+    "timestampMs": 146960,
+    "confidence": null
+  },
+  {
+    "text": " ESP32.",
+    "startMs": 147040,
+    "endMs": 147900,
+    "timestampMs": 147470,
+    "confidence": null
+  },
+  {
+    "text": " Cada",
+    "startMs": 148420,
+    "endMs": 148700,
+    "timestampMs": 148560,
+    "confidence": null
+  },
+  {
+    "text": " LED",
+    "startMs": 148700,
+    "endMs": 148940,
+    "timestampMs": 148820,
+    "confidence": null
+  },
+  {
+    "text": " tem",
+    "startMs": 148940,
+    "endMs": 149040,
+    "timestampMs": 148990,
+    "confidence": null
+  },
+  {
+    "text": " um",
+    "startMs": 149040,
+    "endMs": 149380,
+    "timestampMs": 149210,
+    "confidence": null
+  },
+  {
+    "text": " resistor",
+    "startMs": 149380,
+    "endMs": 149580,
+    "timestampMs": 149480,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 149580,
+    "endMs": 150200,
+    "timestampMs": 149890,
+    "confidence": null
+  },
+  {
+    "text": " 220",
+    "startMs": 150200,
+    "endMs": 150560,
+    "timestampMs": 150380,
+    "confidence": null
+  },
+  {
+    "text": " ohms,",
+    "startMs": 150560,
+    "endMs": 151140,
+    "timestampMs": 150850,
+    "confidence": null
+  },
+  {
+    "text": " o",
+    "startMs": 151540,
+    "endMs": 151720,
+    "timestampMs": 151630,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 151720,
+    "endMs": 151940,
+    "timestampMs": 151830,
+    "confidence": null
+  },
+  {
+    "text": " dá",
+    "startMs": 151940,
+    "endMs": 152420,
+    "timestampMs": 152180,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 152420,
+    "endMs": 152920,
+    "timestampMs": 152670,
+    "confidence": null
+  },
+  {
+    "text": " 5",
+    "startMs": 152920,
+    "endMs": 153240,
+    "timestampMs": 153080,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 153240,
+    "endMs": 153540,
+    "timestampMs": 153390,
+    "confidence": null
+  },
+  {
+    "text": " 7",
+    "startMs": 153540,
+    "endMs": 153740,
+    "timestampMs": 153640,
+    "confidence": null
+  },
+  {
+    "text": " mA,",
+    "startMs": 153740,
+    "endMs": 154400,
+    "timestampMs": 154070,
+    "confidence": null
+  },
+  {
+    "text": " bem",
+    "startMs": 154760,
+    "endMs": 155040,
+    "timestampMs": 154900,
+    "confidence": null
+  },
+  {
+    "text": " dentro",
+    "startMs": 155040,
+    "endMs": 155200,
+    "timestampMs": 155120,
+    "confidence": null
+  },
+  {
+    "text": " do",
+    "startMs": 155200,
+    "endMs": 155520,
+    "timestampMs": 155360,
+    "confidence": null
+  },
+  {
+    "text": " limite",
+    "startMs": 155520,
+    "endMs": 155680,
+    "timestampMs": 155600,
+    "confidence": null
+  },
+  {
+    "text": " do",
+    "startMs": 155680,
+    "endMs": 155840,
+    "timestampMs": 155760,
+    "confidence": null
+  },
+  {
+    "text": " pino.",
+    "startMs": 155840,
+    "endMs": 157300,
+    "timestampMs": 156570,
+    "confidence": null
+  },
+  {
+    "text": " Para",
+    "startMs": 157860,
+    "endMs": 158100,
+    "timestampMs": 157980,
+    "confidence": null
+  },
+  {
+    "text": " testar,",
+    "startMs": 158100,
+    "endMs": 158560,
+    "timestampMs": 158330,
+    "confidence": null
+  },
+  {
+    "text": " compilei",
+    "startMs": 158900,
+    "endMs": 159180,
+    "timestampMs": 159040,
+    "confidence": null
+  },
+  {
+    "text": " o",
+    "startMs": 159180,
+    "endMs": 159480,
+    "timestampMs": 159330,
+    "confidence": null
+  },
+  {
+    "text": " projeto",
+    "startMs": 159480,
+    "endMs": 159680,
+    "timestampMs": 159580,
+    "confidence": null
+  },
+  {
+    "text": " no",
+    "startMs": 159680,
+    "endMs": 159980,
+    "timestampMs": 159830,
+    "confidence": null
+  },
+  {
+    "text": " próprio",
+    "startMs": 159980,
+    "endMs": 160520,
+    "timestampMs": 160250,
+    "confidence": null
+  },
+  {
+    "text": " Open",
+    "startMs": 161800,
+    "endMs": 162100,
+    "timestampMs": 161950,
+    "confidence": null
+  },
+  {
+    "text": " PLC",
+    "startMs": 162100,
+    "endMs": 163780,
+    "timestampMs": 162940,
+    "confidence": null
+  },
+  {
+    "text": " Editor",
+    "startMs": 163780,
+    "endMs": 164120,
+    "timestampMs": 163950,
+    "confidence": null
+  },
+  {
+    "text": " e",
+    "startMs": 164120,
+    "endMs": 164400,
+    "timestampMs": 164260,
+    "confidence": null
+  },
+  {
+    "text": " executei",
+    "startMs": 164400,
+    "endMs": 164620,
+    "timestampMs": 164510,
+    "confidence": null
+  },
+  {
+    "text": " no",
+    "startMs": 164620,
+    "endMs": 164800,
+    "timestampMs": 164710,
+    "confidence": null
+  },
+  {
+    "text": " simulador",
+    "startMs": 164800,
+    "endMs": 165380,
+    "timestampMs": 165090,
+    "confidence": null
+  },
+  {
+    "text": " dele,",
+    "startMs": 165380,
+    "endMs": 165620,
+    "timestampMs": 165500,
+    "confidence": null
+  },
+  {
+    "text": " dando",
+    "startMs": 165860,
+    "endMs": 166000,
+    "timestampMs": 165930,
+    "confidence": null
+  },
+  {
+    "text": " as",
+    "startMs": 166000,
+    "endMs": 166200,
+    "timestampMs": 166100,
+    "confidence": null
+  },
+  {
+    "text": " variáveis",
+    "startMs": 166200,
+    "endMs": 166600,
+    "timestampMs": 166400,
+    "confidence": null
+  },
+  {
+    "text": " pelo",
+    "startMs": 166600,
+    "endMs": 166880,
+    "timestampMs": 166740,
+    "confidence": null
+  },
+  {
+    "text": " decorador.",
+    "startMs": 166880,
+    "endMs": 167520,
+    "timestampMs": 167200,
+    "confidence": null
+  },
+  {
+    "text": " Foram",
+    "startMs": 167840,
+    "endMs": 168200,
+    "timestampMs": 168020,
+    "confidence": null
+  },
+  {
+    "text": " 4",
+    "startMs": 168200,
+    "endMs": 168460,
+    "timestampMs": 168330,
+    "confidence": null
+  },
+  {
+    "text": " ciclos",
+    "startMs": 168460,
+    "endMs": 168900,
+    "timestampMs": 168680,
+    "confidence": null
+  },
+  {
+    "text": " completos,",
+    "startMs": 168900,
+    "endMs": 169440,
+    "timestampMs": 169170,
+    "confidence": null
+  },
+  {
+    "text": " 5",
+    "startMs": 169660,
+    "endMs": 169840,
+    "timestampMs": 169750,
+    "confidence": null
+  },
+  {
+    "text": " injeções",
+    "startMs": 169840,
+    "endMs": 170220,
+    "timestampMs": 170030,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 170220,
+    "endMs": 170520,
+    "timestampMs": 170370,
+    "confidence": null
+  },
+  {
+    "text": " estado",
+    "startMs": 170520,
+    "endMs": 170900,
+    "timestampMs": 170710,
+    "confidence": null
+  },
+  {
+    "text": " inválido",
+    "startMs": 170900,
+    "endMs": 171640,
+    "timestampMs": 171270,
+    "confidence": null
+  },
+  {
+    "text": " e",
+    "startMs": 171640,
+    "endMs": 171920,
+    "timestampMs": 171780,
+    "confidence": null
+  },
+  {
+    "text": " testes",
+    "startMs": 171920,
+    "endMs": 172280,
+    "timestampMs": 172100,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 172280,
+    "endMs": 172820,
+    "timestampMs": 172550,
+    "confidence": null
+  },
+  {
+    "text": " parar",
+    "startMs": 172820,
+    "endMs": 173220,
+    "timestampMs": 173020,
+    "confidence": null
+  },
+  {
+    "text": " e",
+    "startMs": 173220,
+    "endMs": 173480,
+    "timestampMs": 173350,
+    "confidence": null
+  },
+  {
+    "text": " relegar",
+    "startMs": 173480,
+    "endMs": 173660,
+    "timestampMs": 173570,
+    "confidence": null
+  },
+  {
+    "text": " o",
+    "startMs": 173800,
+    "endMs": 173960,
+    "timestampMs": 173880,
+    "confidence": null
+  },
+  {
+    "text": " CLP.",
+    "startMs": 173960,
+    "endMs": 174380,
+    "timestampMs": 174170,
+    "confidence": null
+  },
+  {
+    "text": " Em",
+    "startMs": 175380,
+    "endMs": 175600,
+    "timestampMs": 175490,
+    "confidence": null
+  },
+  {
+    "text": " mais",
+    "startMs": 175600,
+    "endMs": 175900,
+    "timestampMs": 175750,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 175900,
+    "endMs": 176580,
+    "timestampMs": 176240,
+    "confidence": null
+  },
+  {
+    "text": " 21",
+    "startMs": 176580,
+    "endMs": 177000,
+    "timestampMs": 176790,
+    "confidence": null
+  },
+  {
+    "text": " mil",
+    "startMs": 177000,
+    "endMs": 177220,
+    "timestampMs": 177110,
+    "confidence": null
+  },
+  {
+    "text": " amostras,",
+    "startMs": 177220,
+    "endMs": 177840,
+    "timestampMs": 177530,
+    "confidence": null
+  },
+  {
+    "text": " não",
+    "startMs": 178260,
+    "endMs": 178440,
+    "timestampMs": 178350,
+    "confidence": null
+  },
+  {
+    "text": " houve",
+    "startMs": 178440,
+    "endMs": 178940,
+    "timestampMs": 178690,
+    "confidence": null
+  },
+  {
+    "text": " nenhuma",
+    "startMs": 178940,
+    "endMs": 179300,
+    "timestampMs": 179120,
+    "confidence": null
+  },
+  {
+    "text": " violação",
+    "startMs": 179300,
+    "endMs": 179700,
+    "timestampMs": 179500,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 179700,
+    "endMs": 180160,
+    "timestampMs": 179930,
+    "confidence": null
+  },
+  {
+    "text": " segurança.",
+    "startMs": 180160,
+    "endMs": 180780,
+    "timestampMs": 180470,
+    "confidence": null
+  },
+  {
+    "text": " Cada",
+    "startMs": 181480,
+    "endMs": 182100,
+    "timestampMs": 181790,
+    "confidence": null
+  },
+  {
+    "text": " estado",
+    "startMs": 182100,
+    "endMs": 182160,
+    "timestampMs": 182130,
+    "confidence": null
+  },
+  {
+    "text": " durou",
+    "startMs": 182340,
+    "endMs": 182660,
+    "timestampMs": 182500,
+    "confidence": null
+  },
+  {
+    "text": " o",
+    "startMs": 182660,
+    "endMs": 182860,
+    "timestampMs": 182760,
+    "confidence": null
+  },
+  {
+    "text": " tempo",
+    "startMs": 182860,
+    "endMs": 183160,
+    "timestampMs": 183010,
+    "confidence": null
+  },
+  {
+    "text": " programado",
+    "startMs": 183160,
+    "endMs": 183880,
+    "timestampMs": 183520,
+    "confidence": null
+  },
+  {
+    "text": " mais",
+    "startMs": 183880,
+    "endMs": 184100,
+    "timestampMs": 183990,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 184100,
+    "endMs": 184320,
+    "timestampMs": 184210,
+    "confidence": null
+  },
+  {
+    "text": " 20",
+    "startMs": 184320,
+    "endMs": 184500,
+    "timestampMs": 184410,
+    "confidence": null
+  },
+  {
+    "text": " milissegundos,",
+    "startMs": 184500,
+    "endMs": 185260,
+    "timestampMs": 184880,
+    "confidence": null
+  },
+  {
+    "text": " o",
+    "startMs": 185840,
+    "endMs": 185980,
+    "timestampMs": 185910,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 185980,
+    "endMs": 186220,
+    "timestampMs": 186100,
+    "confidence": null
+  },
+  {
+    "text": " é",
+    "startMs": 186220,
+    "endMs": 186720,
+    "timestampMs": 186470,
+    "confidence": null
+  },
+  {
+    "text": " uma",
+    "startMs": 186720,
+    "endMs": 186940,
+    "timestampMs": 186830,
+    "confidence": null
+  },
+  {
+    "text": " varredura",
+    "startMs": 186940,
+    "endMs": 187380,
+    "timestampMs": 187160,
+    "confidence": null
+  },
+  {
+    "text": " do",
+    "startMs": 187480,
+    "endMs": 187760,
+    "timestampMs": 187620,
+    "confidence": null
+  },
+  {
+    "text": " CLP.",
+    "startMs": 187760,
+    "endMs": 188200,
+    "timestampMs": 187980,
+    "confidence": null
+  },
+  {
+    "text": " Por",
+    "startMs": 188480,
+    "endMs": 188720,
+    "timestampMs": 188600,
+    "confidence": null
+  },
+  {
+    "text": " isso,",
+    "startMs": 188720,
+    "endMs": 188880,
+    "timestampMs": 188800,
+    "confidence": null
+  },
+  {
+    "text": " o",
+    "startMs": 188880,
+    "endMs": 189080,
+    "timestampMs": 188980,
+    "confidence": null
+  },
+  {
+    "text": " ciclo",
+    "startMs": 189080,
+    "endMs": 189360,
+    "timestampMs": 189220,
+    "confidence": null
+  },
+  {
+    "text": " real",
+    "startMs": 189360,
+    "endMs": 189700,
+    "timestampMs": 189530,
+    "confidence": null
+  },
+  {
+    "text": " ficou",
+    "startMs": 189700,
+    "endMs": 189900,
+    "timestampMs": 189800,
+    "confidence": null
+  },
+  {
+    "text": " em",
+    "startMs": 189900,
+    "endMs": 190380,
+    "timestampMs": 190140,
+    "confidence": null
+  },
+  {
+    "text": " 23",
+    "startMs": 190380,
+    "endMs": 190920,
+    "timestampMs": 190650,
+    "confidence": null
+  },
+  {
+    "text": ",12",
+    "startMs": 190920,
+    "endMs": 191680,
+    "timestampMs": 191300,
+    "confidence": null
+  },
+  {
+    "text": " segundos.",
+    "startMs": 191680,
+    "endMs": 192900,
+    "timestampMs": 192290,
+    "confidence": null
+  },
+  {
+    "text": " Depois,",
+    "startMs": 193980,
+    "endMs": 194160,
+    "timestampMs": 194070,
+    "confidence": null
+  },
+  {
+    "text": " compilei",
+    "startMs": 194460,
+    "endMs": 194640,
+    "timestampMs": 194550,
+    "confidence": null
+  },
+  {
+    "text": " o",
+    "startMs": 194640,
+    "endMs": 194820,
+    "timestampMs": 194730,
+    "confidence": null
+  },
+  {
+    "text": " mesmo",
+    "startMs": 194820,
+    "endMs": 195140,
+    "timestampMs": 194980,
+    "confidence": null
+  },
+  {
+    "text": " letter",
+    "startMs": 195140,
+    "endMs": 195580,
+    "timestampMs": 195360,
+    "confidence": null
+  },
+  {
+    "text": " para",
+    "startMs": 195580,
+    "endMs": 195760,
+    "timestampMs": 195670,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 196100,
+    "endMs": 196280,
+    "timestampMs": 196190,
+    "confidence": null
+  },
+  {
+    "text": " placa",
+    "startMs": 196280,
+    "endMs": 196780,
+    "timestampMs": 196530,
+    "confidence": null
+  },
+  {
+    "text": " ESP32",
+    "startMs": 196780,
+    "endMs": 197660,
+    "timestampMs": 197220,
+    "confidence": null
+  },
+  {
+    "text": " e",
+    "startMs": 197660,
+    "endMs": 197860,
+    "timestampMs": 197760,
+    "confidence": null
+  },
+  {
+    "text": " carreguei",
+    "startMs": 197860,
+    "endMs": 198640,
+    "timestampMs": 198250,
+    "confidence": null
+  },
+  {
+    "text": " o",
+    "startMs": 198640,
+    "endMs": 199320,
+    "timestampMs": 198980,
+    "confidence": null
+  },
+  {
+    "text": " firmware",
+    "startMs": 199320,
+    "endMs": 200160,
+    "timestampMs": 199740,
+    "confidence": null
+  },
+  {
+    "text": " num",
+    "startMs": 200160,
+    "endMs": 200480,
+    "timestampMs": 200320,
+    "confidence": null
+  },
+  {
+    "text": " ESP32",
+    "startMs": 200480,
+    "endMs": 201300,
+    "timestampMs": 200890,
+    "confidence": null
+  },
+  {
+    "text": " virtual,",
+    "startMs": 201300,
+    "endMs": 201460,
+    "timestampMs": 201380,
+    "confidence": null
+  },
+  {
+    "text": " o",
+    "startMs": 201640,
+    "endMs": 201800,
+    "timestampMs": 201720,
+    "confidence": null
+  },
+  {
+    "text": " simulador",
+    "startMs": 201800,
+    "endMs": 202520,
+    "timestampMs": 202160,
+    "confidence": null
+  },
+  {
+    "text": " Woking,",
+    "startMs": 202520,
+    "endMs": 202940,
+    "timestampMs": 202730,
+    "confidence": null
+  },
+  {
+    "text": " com",
+    "startMs": 203440,
+    "endMs": 203520,
+    "timestampMs": 203480,
+    "confidence": null
+  },
+  {
+    "text": " o",
+    "startMs": 203520,
+    "endMs": 203680,
+    "timestampMs": 203600,
+    "confidence": null
+  },
+  {
+    "text": " mesmo",
+    "startMs": 203680,
+    "endMs": 204080,
+    "timestampMs": 203880,
+    "confidence": null
+  },
+  {
+    "text": " circuito.",
+    "startMs": 204080,
+    "endMs": 204460,
+    "timestampMs": 204270,
+    "confidence": null
+  },
+  {
+    "text": " O",
+    "startMs": 204660,
+    "endMs": 204780,
+    "timestampMs": 204720,
+    "confidence": null
+  },
+  {
+    "text": " semáforo",
+    "startMs": 204780,
+    "endMs": 205480,
+    "timestampMs": 205130,
+    "confidence": null
+  },
+  {
+    "text": " partiu",
+    "startMs": 205480,
+    "endMs": 205900,
+    "timestampMs": 205690,
+    "confidence": null
+  },
+  {
+    "text": " com",
+    "startMs": 205900,
+    "endMs": 206180,
+    "timestampMs": 206040,
+    "confidence": null
+  },
+  {
+    "text": " um",
+    "startMs": 206180,
+    "endMs": 206520,
+    "timestampMs": 206350,
+    "confidence": null
+  },
+  {
+    "text": " segundo",
+    "startMs": 206520,
+    "endMs": 206700,
+    "timestampMs": 206610,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 206700,
+    "endMs": 206940,
+    "timestampMs": 206820,
+    "confidence": null
+  },
+  {
+    "text": " vermelho",
+    "startMs": 206940,
+    "endMs": 207760,
+    "timestampMs": 207350,
+    "confidence": null
+  },
+  {
+    "text": " nas",
+    "startMs": 207760,
+    "endMs": 207940,
+    "timestampMs": 207850,
+    "confidence": null
+  },
+  {
+    "text": " duas",
+    "startMs": 207940,
+    "endMs": 208180,
+    "timestampMs": 208060,
+    "confidence": null
+  },
+  {
+    "text": " ruas",
+    "startMs": 208180,
+    "endMs": 208500,
+    "timestampMs": 208340,
+    "confidence": null
+  },
+  {
+    "text": " e",
+    "startMs": 208500,
+    "endMs": 208820,
+    "timestampMs": 208660,
+    "confidence": null
+  },
+  {
+    "text": " repetiu",
+    "startMs": 208820,
+    "endMs": 209300,
+    "timestampMs": 209060,
+    "confidence": null
+  },
+  {
+    "text": " o",
+    "startMs": 209300,
+    "endMs": 209520,
+    "timestampMs": 209410,
+    "confidence": null
+  },
+  {
+    "text": " ciclo",
+    "startMs": 209520,
+    "endMs": 209740,
+    "timestampMs": 209630,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 209740,
+    "endMs": 210100,
+    "timestampMs": 209920,
+    "confidence": null
+  },
+  {
+    "text": " 23",
+    "startMs": 210100,
+    "endMs": 210700,
+    "timestampMs": 210400,
+    "confidence": null
+  },
+  {
+    "text": " segundos,",
+    "startMs": 210700,
+    "endMs": 211100,
+    "timestampMs": 210900,
+    "confidence": null
+  },
+  {
+    "text": " em",
+    "startMs": 211480,
+    "endMs": 211640,
+    "timestampMs": 211560,
+    "confidence": null
+  },
+  {
+    "text": " mais",
+    "startMs": 211640,
+    "endMs": 211760,
+    "timestampMs": 211700,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 211760,
+    "endMs": 211940,
+    "timestampMs": 211850,
+    "confidence": null
+  },
+  {
+    "text": " 3",
+    "startMs": 211940,
+    "endMs": 212140,
+    "timestampMs": 212040,
+    "confidence": null
+  },
+  {
+    "text": ".600",
+    "startMs": 212140,
+    "endMs": 212700,
+    "timestampMs": 212420,
+    "confidence": null
+  },
+  {
+    "text": " leituras",
+    "startMs": 212700,
+    "endMs": 213140,
+    "timestampMs": 212920,
+    "confidence": null
+  },
+  {
+    "text": " dos",
+    "startMs": 213140,
+    "endMs": 213420,
+    "timestampMs": 213280,
+    "confidence": null
+  },
+  {
+    "text": " LEDs.",
+    "startMs": 213420,
+    "endMs": 213700,
+    "timestampMs": 213560,
+    "confidence": null
+  },
+  {
+    "text": " As",
+    "startMs": 214180,
+    "endMs": 214360,
+    "timestampMs": 214270,
+    "confidence": null
+  },
+  {
+    "text": " duas",
+    "startMs": 214360,
+    "endMs": 214580,
+    "timestampMs": 214470,
+    "confidence": null
+  },
+  {
+    "text": " ruas",
+    "startMs": 214580,
+    "endMs": 214980,
+    "timestampMs": 214780,
+    "confidence": null
+  },
+  {
+    "text": " nunca",
+    "startMs": 214980,
+    "endMs": 215740,
+    "timestampMs": 215360,
+    "confidence": null
+  },
+  {
+    "text": " ficaram",
+    "startMs": 215740,
+    "endMs": 216140,
+    "timestampMs": 215940,
+    "confidence": null
+  },
+  {
+    "text": " liberadas",
+    "startMs": 216140,
+    "endMs": 216520,
+    "timestampMs": 216330,
+    "confidence": null
+  },
+  {
+    "text": " ao",
+    "startMs": 216520,
+    "endMs": 216700,
+    "timestampMs": 216610,
+    "confidence": null
+  },
+  {
+    "text": " mesmo",
+    "startMs": 216700,
+    "endMs": 217040,
+    "timestampMs": 216870,
+    "confidence": null
+  },
+  {
+    "text": " tempo.",
+    "startMs": 217040,
+    "endMs": 217260,
+    "timestampMs": 217150,
+    "confidence": null
+  },
+  {
+    "text": " Também",
+    "startMs": 218500,
+    "endMs": 218800,
+    "timestampMs": 218650,
+    "confidence": null
+  },
+  {
+    "text": " fiz",
+    "startMs": 218800,
+    "endMs": 218900,
+    "timestampMs": 218850,
+    "confidence": null
+  },
+  {
+    "text": " um",
+    "startMs": 218900,
+    "endMs": 219120,
+    "timestampMs": 219010,
+    "confidence": null
+  },
+  {
+    "text": " painel",
+    "startMs": 219120,
+    "endMs": 219440,
+    "timestampMs": 219280,
+    "confidence": null
+  },
+  {
+    "text": " supervisório",
+    "startMs": 219440,
+    "endMs": 220080,
+    "timestampMs": 219760,
+    "confidence": null
+  },
+  {
+    "text": " web",
+    "startMs": 220080,
+    "endMs": 220600,
+    "timestampMs": 220340,
+    "confidence": null
+  },
+  {
+    "text": " para",
+    "startMs": 220600,
+    "endMs": 220920,
+    "timestampMs": 220760,
+    "confidence": null
+  },
+  {
+    "text": " visualizar",
+    "startMs": 220920,
+    "endMs": 221260,
+    "timestampMs": 221090,
+    "confidence": null
+  },
+  {
+    "text": " o",
+    "startMs": 221260,
+    "endMs": 221420,
+    "timestampMs": 221340,
+    "confidence": null
+  },
+  {
+    "text": " funcionamento.",
+    "startMs": 221420,
+    "endMs": 221980,
+    "timestampMs": 221700,
+    "confidence": null
+  },
+  {
+    "text": " Ele",
+    "startMs": 222300,
+    "endMs": 222400,
+    "timestampMs": 222350,
+    "confidence": null
+  },
+  {
+    "text": " é",
+    "startMs": 222400,
+    "endMs": 222480,
+    "timestampMs": 222440,
+    "confidence": null
+  },
+  {
+    "text": " uma",
+    "startMs": 222480,
+    "endMs": 222680,
+    "timestampMs": 222580,
+    "confidence": null
+  },
+  {
+    "text": " simulação",
+    "startMs": 222680,
+    "endMs": 223120,
+    "timestampMs": 222900,
+    "confidence": null
+  },
+  {
+    "text": " em",
+    "startMs": 223120,
+    "endMs": 223460,
+    "timestampMs": 223290,
+    "confidence": null
+  },
+  {
+    "text": " JavaScript",
+    "startMs": 223460,
+    "endMs": 223920,
+    "timestampMs": 223690,
+    "confidence": null
+  },
+  {
+    "text": " e",
+    "startMs": 223920,
+    "endMs": 224060,
+    "timestampMs": 223990,
+    "confidence": null
+  },
+  {
+    "text": " não",
+    "startMs": 224060,
+    "endMs": 224340,
+    "timestampMs": 224200,
+    "confidence": null
+  },
+  {
+    "text": " executa",
+    "startMs": 224340,
+    "endMs": 224660,
+    "timestampMs": 224500,
+    "confidence": null
+  },
+  {
+    "text": " o",
+    "startMs": 224660,
+    "endMs": 224720,
+    "timestampMs": 224690,
+    "confidence": null
+  },
+  {
+    "text": " LER,",
+    "startMs": 224720,
+    "endMs": 224960,
+    "timestampMs": 224840,
+    "confidence": null
+  },
+  {
+    "text": " mas",
+    "startMs": 225460,
+    "endMs": 225640,
+    "timestampMs": 225550,
+    "confidence": null
+  },
+  {
+    "text": " usa",
+    "startMs": 225640,
+    "endMs": 225760,
+    "timestampMs": 225700,
+    "confidence": null
+  },
+  {
+    "text": " as",
+    "startMs": 225760,
+    "endMs": 225880,
+    "timestampMs": 225820,
+    "confidence": null
+  },
+  {
+    "text": " mesmas",
+    "startMs": 225880,
+    "endMs": 226240,
+    "timestampMs": 226060,
+    "confidence": null
+  },
+  {
+    "text": " regras",
+    "startMs": 226240,
+    "endMs": 226620,
+    "timestampMs": 226430,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 226620,
+    "endMs": 226820,
+    "timestampMs": 226720,
+    "confidence": null
+  },
+  {
+    "text": " intertravamento.",
+    "startMs": 226820,
+    "endMs": 227620,
+    "timestampMs": 227220,
+    "confidence": null
+  },
+  {
+    "text": " O",
+    "startMs": 228700,
+    "endMs": 228800,
+    "timestampMs": 228750,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 228800,
+    "endMs": 229120,
+    "timestampMs": 228960,
+    "confidence": null
+  },
+  {
+    "text": " falta",
+    "startMs": 229120,
+    "endMs": 229360,
+    "timestampMs": 229240,
+    "confidence": null
+  },
+  {
+    "text": " ainda",
+    "startMs": 229360,
+    "endMs": 229500,
+    "timestampMs": 229430,
+    "confidence": null
+  },
+  {
+    "text": " é",
+    "startMs": 229500,
+    "endMs": 229620,
+    "timestampMs": 229560,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 229620,
+    "endMs": 229820,
+    "timestampMs": 229720,
+    "confidence": null
+  },
+  {
+    "text": " parte",
+    "startMs": 229820,
+    "endMs": 230180,
+    "timestampMs": 230000,
+    "confidence": null
+  },
+  {
+    "text": " física,",
+    "startMs": 230180,
+    "endMs": 230320,
+    "timestampMs": 230250,
+    "confidence": null
+  },
+  {
+    "text": " montar",
+    "startMs": 230540,
+    "endMs": 231540,
+    "timestampMs": 231040,
+    "confidence": null
+  },
+  {
+    "text": " o",
+    "startMs": 231540,
+    "endMs": 231900,
+    "timestampMs": 231720,
+    "confidence": null
+  },
+  {
+    "text": " circuito,",
+    "startMs": 231900,
+    "endMs": 232320,
+    "timestampMs": 232110,
+    "confidence": null
+  },
+  {
+    "text": " gravar",
+    "startMs": 232540,
+    "endMs": 232740,
+    "timestampMs": 232640,
+    "confidence": null
+  },
+  {
+    "text": " o",
+    "startMs": 232740,
+    "endMs": 233040,
+    "timestampMs": 232890,
+    "confidence": null
+  },
+  {
+    "text": " programa",
+    "startMs": 233040,
+    "endMs": 233160,
+    "timestampMs": 233100,
+    "confidence": null
+  },
+  {
+    "text": " no",
+    "startMs": 233160,
+    "endMs": 233360,
+    "timestampMs": 233260,
+    "confidence": null
+  },
+  {
+    "text": " ESP32G",
+    "startMs": 233360,
+    "endMs": 234460,
+    "timestampMs": 233910,
+    "confidence": null
+  },
+  {
+    "text": " e",
+    "startMs": 234460,
+    "endMs": 234580,
+    "timestampMs": 234520,
+    "confidence": null
+  },
+  {
+    "text": " cronamentar",
+    "startMs": 234580,
+    "endMs": 235040,
+    "timestampMs": 234810,
+    "confidence": null
+  },
+  {
+    "text": " os",
+    "startMs": 235040,
+    "endMs": 235200,
+    "timestampMs": 235120,
+    "confidence": null
+  },
+  {
+    "text": " tempos.",
+    "startMs": 235200,
+    "endMs": 235480,
+    "timestampMs": 235340,
+    "confidence": null
+  },
+  {
+    "text": " Por",
+    "startMs": 235920,
+    "endMs": 236040,
+    "timestampMs": 235980,
+    "confidence": null
+  },
+  {
+    "text": " isso,",
+    "startMs": 236040,
+    "endMs": 236120,
+    "timestampMs": 236080,
+    "confidence": null
+  },
+  {
+    "text": " não",
+    "startMs": 236160,
+    "endMs": 236300,
+    "timestampMs": 236230,
+    "confidence": null
+  },
+  {
+    "text": " apresenta",
+    "startMs": 236300,
+    "endMs": 236720,
+    "timestampMs": 236510,
+    "confidence": null
+  },
+  {
+    "text": " nenhum",
+    "startMs": 236720,
+    "endMs": 237120,
+    "timestampMs": 236920,
+    "confidence": null
+  },
+  {
+    "text": " resultado",
+    "startMs": 237120,
+    "endMs": 237440,
+    "timestampMs": 237280,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 237440,
+    "endMs": 237860,
+    "timestampMs": 237650,
+    "confidence": null
+  },
+  {
+    "text": " hardware.",
+    "startMs": 237860,
+    "endMs": 238140,
+    "timestampMs": 238000,
+    "confidence": null
+  },
+  {
+    "text": " A",
+    "startMs": 238500,
+    "endMs": 238680,
+    "timestampMs": 238590,
+    "confidence": null
+  },
+  {
+    "text": " lógica,",
+    "startMs": 238680,
+    "endMs": 239020,
+    "timestampMs": 238850,
+    "confidence": null
+  },
+  {
+    "text": " porém,",
+    "startMs": 239100,
+    "endMs": 239400,
+    "timestampMs": 239250,
+    "confidence": null
+  },
+  {
+    "text": " já",
+    "startMs": 239580,
+    "endMs": 239740,
+    "timestampMs": 239660,
+    "confidence": null
+  },
+  {
+    "text": " foi",
+    "startMs": 239740,
+    "endMs": 240020,
+    "timestampMs": 239880,
+    "confidence": null
+  },
+  {
+    "text": " validada",
+    "startMs": 240020,
+    "endMs": 240300,
+    "timestampMs": 240160,
+    "confidence": null
+  },
+  {
+    "text": " no",
+    "startMs": 240300,
+    "endMs": 240460,
+    "timestampMs": 240380,
+    "confidence": null
+  },
+  {
+    "text": " simulador",
+    "startMs": 240460,
+    "endMs": 241400,
+    "timestampMs": 240930,
+    "confidence": null
+  },
+  {
+    "text": " Open",
+    "startMs": 241400,
+    "endMs": 241940,
+    "timestampMs": 241670,
+    "confidence": null
+  },
+  {
+    "text": " PLC",
+    "startMs": 241940,
+    "endMs": 242480,
+    "timestampMs": 242210,
+    "confidence": null
+  },
+  {
+    "text": " e",
+    "startMs": 242480,
+    "endMs": 242600,
+    "timestampMs": 242540,
+    "confidence": null
+  },
+  {
+    "text": " no",
+    "startMs": 242600,
+    "endMs": 242720,
+    "timestampMs": 242660,
+    "confidence": null
+  },
+  {
+    "text": " ESP32",
+    "startMs": 242720,
+    "endMs": 243480,
+    "timestampMs": 243100,
+    "confidence": null
+  },
+  {
+    "text": " virtual.",
+    "startMs": 243480,
+    "endMs": 243740,
+    "timestampMs": 243610,
+    "confidence": null
+  },
+  {
+    "text": " Obrigado.",
+    "startMs": 244080,
+    "endMs": 244320,
+    "timestampMs": 244200,
+    "confidence": null
+  }
+]

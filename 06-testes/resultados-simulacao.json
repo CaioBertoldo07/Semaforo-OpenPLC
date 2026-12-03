@@ -1,0 +1,306 @@
+{
+  "A_partida_e_ciclos": {
+    "periodo_varredura_ms": 20.0,
+    "amostras": 9599,
+    "resolucao": {
+      "mediana_ms": 10.0,
+      "max_ms": 10,
+      "min_ms": 10
+    },
+    "invariantes": {
+      "amostras_verificadas": 9599,
+      "falhas": {
+        "verdes_simultaneos": 0,
+        "verde_ou_amarelo_nas_duas_ruas": 0,
+        "rua_A_sem_exatamente_um_sinal": 0,
+        "rua_B_sem_exatamente_um_sinal": 0,
+        "saidas_diferentes_da_tabela": 0,
+        "mais_de_um_ST_ativo": 0
+      },
+      "aprovado": true
+    },
+    "partida": {
+      "primeira_amostra_ms": 20,
+      "estado_inicial": 0,
+      "saidas_iniciais": {
+        "A_VERMELHO": 1,
+        "A_AMARELO": 0,
+        "A_VERDE": 0,
+        "B_VERMELHO": 1,
+        "B_AMARELO": 0,
+        "B_VERDE": 0
+      },
+      "duracao_vermelho_total_partida_ms": 1020
+    },
+    "duracoes_por_estado_ms": {
+      "E1": {
+        "nominal": 10000,
+        "medidas": [
+          10020,
+          10020,
+          10020,
+          10020
+        ],
+        "desvio_max": 20
+      },
+      "E2": {
+        "nominal": 2000,
+        "medidas": [
+          2020,
+          2020,
+          2020,
+          2020
+        ],
+        "desvio_max": 20
+      },
+      "E3": {
+        "nominal": 1000,
+        "medidas": [
+          1020,
+          1020,
+          1020,
+          1020
+        ],
+        "desvio_max": 20
+      },
+      "E4": {
+        "nominal": 7000,
+        "medidas": [
+          7020,
+          7020,
+          7020,
+          7020
+        ],
+        "desvio_max": 20
+      },
+      "E5": {
+        "nominal": 2000,
+        "medidas": [
+          2020,
+          2020,
+          2020,
+          2020
+        ],
+        "desvio_max": 20
+      },
+      "E6": {
+        "nominal": 1000,
+        "medidas": [
+          1020,
+          1020,
+          1020,
+          1020
+        ],
+        "desvio_max": 20
+      }
+    },
+    "ciclos_completos_ms": [
+      23120,
+      23120,
+      23120,
+      23120
+    ],
+    "sequencia_estados": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      1
+    ],
+    "sequencia_correta": true,
+    "vermelho_simultaneo_ms": {
+      "E3": [
+        1020,
+        1020,
+        1020,
+        1020
+      ],
+      "E6": [
+        1020,
+        1020,
+        1020,
+        1020
+      ]
+    }
+  },
+  "B_estados_invalidos": {
+    "amostras": 7412,
+    "resolucao": {
+      "mediana_ms": 10,
+      "max_ms": 20,
+      "min_ms": 10
+    },
+    "invariantes": {
+      "amostras_verificadas": 7412,
+      "falhas": {
+        "verdes_simultaneos": 0,
+        "verde_ou_amarelo_nas_duas_ruas": 0,
+        "rua_A_sem_exatamente_um_sinal": 0,
+        "rua_B_sem_exatamente_um_sinal": 0,
+        "saidas_diferentes_da_tabela": 0,
+        "mais_de_um_ST_ativo": 0
+      },
+      "aprovado": true
+    },
+    "injecoes": [
+      {
+        "acao": "force ESTADO=9",
+        "amostras_durante_forcamento": 27,
+        "estado_invalido_sinalizado": true,
+        "vermelho_nas_duas_ruas_durante": true,
+        "recuperacao_para_E0_apos_liberar_ms": 50,
+        "retorno_a_E1_apos_E0_ms": 1020
+      },
+      {
+        "acao": "force ESTADO=-1",
+        "amostras_durante_forcamento": 27,
+        "estado_invalido_sinalizado": true,
+        "vermelho_nas_duas_ruas_durante": true,
+        "recuperacao_para_E0_apos_liberar_ms": 50,
+        "retorno_a_E1_apos_E0_ms": 1020
+      },
+      {
+        "acao": "force ESTADO=7",
+        "amostras_durante_forcamento": 27,
+        "estado_invalido_sinalizado": true,
+        "vermelho_nas_duas_ruas_durante": true,
+        "recuperacao_para_E0_apos_liberar_ms": 50,
+        "retorno_a_E1_apos_E0_ms": 1020
+      },
+      {
+        "acao": "force ESTADO=100",
+        "amostras_durante_forcamento": 27,
+        "estado_invalido_sinalizado": true,
+        "vermelho_nas_duas_ruas_durante": true,
+        "recuperacao_para_E0_apos_liberar_ms": 50,
+        "retorno_a_E1_apos_E0_ms": 1020
+      },
+      {
+        "acao": "force ESTADO=8",
+        "amostras_durante_forcamento": 7,
+        "estado_invalido_sinalizado": true,
+        "vermelho_nas_duas_ruas_durante": true,
+        "recuperacao_para_E0_apos_liberar_ms": 50,
+        "retorno_a_E1_apos_E0_ms": 1020
+      }
+    ],
+    "sequencia_estados": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      null,
+      0,
+      1,
+      null,
+      0,
+      1,
+      null,
+      0,
+      1,
+      null,
+      0,
+      1,
+      2,
+      3,
+      4,
+      null,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      1
+    ]
+  },
+  "C_stop_run_e_nova_partida": {
+    "invariantes_em_execucao": {
+      "amostras_verificadas": 4193,
+      "falhas": {
+        "verdes_simultaneos": 0,
+        "verde_ou_amarelo_nas_duas_ruas": 0,
+        "rua_A_sem_exatamente_um_sinal": 0,
+        "rua_B_sem_exatamente_um_sinal": 0,
+        "saidas_diferentes_da_tabela": 0,
+        "mais_de_um_ST_ativo": 0
+      },
+      "aprovado": true
+    },
+    "estado_antes_do_stop": 4,
+    "saidas_com_clp_parado": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "estado_com_clp_parado": [
+      0
+    ],
+    "apos_run": {
+      "primeiro_estado": 0,
+      "duracao_E0_ms": 1010,
+      "sequencia": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        1
+      ]
+    },
+    "segunda_partida_a_frio": {
+      "primeiro_estado": 0,
+      "saidas_iniciais": {
+        "A_VERMELHO": 1,
+        "A_AMARELO": 0,
+        "A_VERDE": 0,
+        "B_VERMELHO": 1,
+        "B_AMARELO": 0,
+        "B_VERDE": 0
+      },
+      "duracao_E0_ms": 1020,
+      "invariantes": {
+        "amostras_verificadas": 299,
+        "falhas": {
+          "verdes_simultaneos": 0,
+          "verde_ou_amarelo_nas_duas_ruas": 0,
+          "rua_A_sem_exatamente_um_sinal": 0,
+          "rua_B_sem_exatamente_um_sinal": 0,
+          "saidas_diferentes_da_tabela": 0,
+          "mais_de_um_ST_ativo": 0
+        },
+        "aprovado": true
+      }
+    }
+  }
+}

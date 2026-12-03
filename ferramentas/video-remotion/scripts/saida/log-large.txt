@@ -1,0 +1,3 @@
+duração (s): 244.32
+pausas >= 0,7 s: 15
+palavras: 563

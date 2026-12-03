@@ -1,0 +1,42 @@
+File already exists at <pasta-de-trabalho>\ud\User\settings.json.
+Skipping creation.
+File already exists at <pasta-de-trabalho>\ud\User\History\projects.json.
+Skipping creation.
+File already exists at <pasta-de-trabalho>\ud\User\History\libraries.json.
+Skipping creation.
+Could not refresh the installed-core list: Command failed: "<pasta-de-trabalho>\ope\node_modules\electron\dist\resources\bin\arduino-cli.exe" core list --json
+O sistema n�o pode encontrar o caminho especificado.
+
+Building "Semaforo" for OpenPLC Simulator…
+Starting compilation process...
+Compiling program for project: <pasta-de-trabalho>\\gen\Semaforo and board target: OpenPLC Simulator
+Host Hardware Info:
+
+      System Architecture - x64
+      Operating System - win32
+      Processor - Intel64 Family 6 Model 186 Stepping 2, GenuineIntel
+      Logical CPU Cores - 12
+      CPU Frequency - 2688 MHz
+      CPU Model - Intel(R) Core(TM) 5 210H
+    
+Checking tools availability...
+Arduino CLI available at version 1.4.1
+STruC++ available at version 0.8.1
+Directories for compilation source files created.
+Generating Structured Text...
+Compiling Structured Text to C++ with STruC++...
+Debug map: 84 leaves in 1 arrays
+Composing firmware bundle...
+Compiling the simulator module...
+Compiling 6 of 26 files (20 reused)...
+Compiled src/arduino_runtime_glue.cpp (1/6)
+Compiled examples/Baremetal/modbus_debug.cpp (2/6)
+Compiled examples/Baremetal/Baremetal.cpp (3/6)
+Compiled src/generated_debug.cpp (4/6)
+Compiled src/pou_MAIN.cpp (5/6)
+Compiled src/configuration.cpp (6/6)
+Linking simulator.wasm...
+Simulator module compiled: 26 files (20 reused).
+Simulator firmware ready
+Compilation successful.
+Compilation complete

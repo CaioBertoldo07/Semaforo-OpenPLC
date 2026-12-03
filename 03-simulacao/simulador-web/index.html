@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Semáforo de cruzamento — supervisório (simulação comportamental)</title>
+  <meta name="description" content="Simulador comportamental do semáforo de duas ruas do projeto OpenPLC + ESP32 (UEA — Automação Industrial).">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+      <symbol id="i-pause" viewBox="0 0 24 24"><rect x="6.5" y="5.5" width="3.6" height="13" rx="1" fill="currentColor"/><rect x="13.9" y="5.5" width="3.6" height="13" rx="1" fill="currentColor"/></symbol>
+      <symbol id="i-restart" viewBox="0 0 24 24"><path d="M4.5 12a7.5 7.5 0 1 0 2.2-5.3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M4.5 4.5v4h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-x" viewBox="0 0 24 24"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
+      <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3.8L2.8 19.5h18.4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 10v4.2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="17" r="1.2" fill="currentColor"/></symbol>
+      <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7.5 3v5.6c0 4.6-3.2 8.2-7.5 9.4-4.3-1.2-7.5-4.8-7.5-9.4V6z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8.6 12.2l2.4 2.4 4.4-4.6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <filter id="brilho" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="7"/></filter>
+    </defs>
+  </svg>
+
+  <header class="topo">
+    <div class="topo-inner">
+      <div class="marca">
+        <h1>Semáforo de cruzamento</h1>
+        <p>Rua A × Rua B · ESP32 + OpenPLC (Ladder) · UEA — Automação Industrial</p>
+      </div>
+      <div class="topo-status">
+        <span class="selo" title="Este painel reproduz o comportamento especificado em JavaScript. O programa Ladder foi validado separadamente no simulador do OpenPLC.">Simulação comportamental — não executa o Ladder</span>
+        <span class="relogio"><span class="rotulo">Tempo de operação</span> <b id="relogio">00:00,0</b></span>
+      </div>
+    </div>
+  </header>
+
+  <main class="grade">
+    <!-- Cruzamento -->
+    <section class="painel p-cruzamento" aria-labelledby="t-cruz">
+      <div class="painel-cab">
+        <h2 id="t-cruz">Cruzamento</h2>
+        <span class="painel-info" id="fluxo-resumo">—</span>
+      </div>
+      <div class="cruz-wrap">
+        <svg class="cruz" viewBox="0 0 480 440" role="img" aria-labelledby="cruz-desc">
+          <desc id="cruz-desc">Vista superior do cruzamento. A Rua A corre na horizontal e a Rua B na vertical. Cada rua tem um semáforo de três lâmpadas.</desc>
+          <rect x="0" y="0" width="480" height="440" class="quadra"/>
+          <!-- vias -->
+          <rect x="0" y="170" width="480" height="100" class="via"/>
+          <rect x="190" y="0" width="100" height="440" class="via"/>
+          <!-- calçadas (meio-fio) -->
+          <path class="meiofio" d="M0 166h186v-166M294 0v166h186M0 274h186v166M294 440v-166h186"/>
+          <!-- faixas centrais -->
+          <path class="faixa" d="M0 220h150M330 220h150"/>
+          <path class="faixa" d="M240 0v130M240 310v130"/>
+          <!-- faixas de pedestre -->
+          <g class="zebra">
+            <path d="M162 178v84M170 178v84M178 178v84" />
+            <path d="M302 178v84M310 178v84M318 178v84" />
+            <path d="M198 142h84M198 150h84M198 158h84" />
+            <path d="M198 282h84M198 290h84M198 298h84" />
+          </g>
+          <!-- linhas de retenção -->
+          <path class="retencao" d="M150 222v44"/>
+          <path class="retencao" d="M194 130h44"/>
+          <!-- setas de fluxo -->
+          <g id="seta-A" class="seta" data-rua="A"><path d="M58 244h58m-12-10 12 10-12 10"/></g>
+          <g id="seta-B" class="seta" data-rua="B"><path d="M216 40v58m-10-12 10 12 10-12"/></g>
+          <text x="22" y="200" class="rua-nome">RUA A</text>
+          <text x="262" y="30" class="rua-nome" transform="rotate(90 262 30)">RUA B</text>
+
+          <!-- Semáforo da Rua A (canto inferior esquerdo, voltado para quem trafega no sentido leste) -->
+          <g class="semaforo" transform="translate(112 296)">
+            <rect x="-4" y="104" width="8" height="34" class="poste"/>
+            <rect x="-24" y="0" width="48" height="108" rx="10" class="caixa"/>
+            <g data-lampada="A_VERMELHO" data-cor="vermelho"><circle class="halo" cx="0" cy="20" r="14" filter="url(#brilho)"/><circle class="lente" cx="0" cy="20" r="13"/></g>
+            <g data-lampada="A_AMARELO" data-cor="amarelo"><circle class="halo" cx="0" cy="54" r="14" filter="url(#brilho)"/><circle class="lente" cx="0" cy="54" r="13"/></g>
+            <g data-lampada="A_VERDE" data-cor="verde"><circle class="halo" cx="0" cy="88" r="14" filter="url(#brilho)"/><circle class="lente" cx="0" cy="88" r="13"/></g>
+            <text x="-34" y="18" class="sem-rotulo" text-anchor="end">Semáforo A</text>
+            <text x="-34" y="34" class="sem-sub" text-anchor="end">%QX0.0–0.2</text>
+          </g>
+          <!-- Semáforo da Rua B (canto superior esquerdo, voltado para quem trafega no sentido sul) -->
+          <g class="semaforo" transform="translate(112 22)">
+            <rect x="-4" y="104" width="8" height="18" class="poste"/>
+            <rect x="-24" y="0" width="48" height="108" rx="10" class="caixa"/>
+            <g data-lampada="B_VERMELHO" data-cor="vermelho"><circle class="halo" cx="0" cy="20" r="14" filter="url(#brilho)"/><circle class="lente" cx="0" cy="20" r="13"/></g>
+            <g data-lampada="B_AMARELO" data-cor="amarelo"><circle class="halo" cx="0" cy="54" r="14" filter="url(#brilho)"/><circle class="lente" cx="0" cy="54" r="13"/></g>
+            <g data-lampada="B_VERDE" data-cor="verde"><circle class="halo" cx="0" cy="88" r="14" filter="url(#brilho)"/><circle class="lente" cx="0" cy="88" r="13"/></g>
+            <text x="-34" y="18" class="sem-rotulo" text-anchor="end">Semáforo B</text>
+            <text x="-34" y="34" class="sem-sub" text-anchor="end">%QX0.3–0.5</text>
+          </g>
+        </svg>
+      </div>
+    </section>
+
+    <!-- Estado, segurança e comandos -->
+    <section class="painel p-estado" aria-labelledby="t-estado">
+      <div class="painel-cab">
+        <h2 id="t-estado">Estado ativo</h2>
+        <span class="painel-info" id="execucao">Parado</span>
+      </div>
+      <div class="estado-corpo">
+        <div class="estado-linha">
+          <div class="estado-id" id="estado-id" aria-live="polite">E0</div>
+          <div class="estado-texto">
+            <div class="estado-desc" id="estado-desc">Partida segura</div>
+            <div class="estado-ruas" id="estado-ruas">Rua A vermelho · Rua B vermelho</div>
+          </div>
+          <div class="contagem">
+            <span class="rotulo">Restante</span>
+            <span class="contagem-valor"><b id="contagem">1,0</b><small>s</small></span>
+          </div>
+        </div>
+        <div class="barra" aria-hidden="true"><span id="barra-estado"></span></div>
+        <dl class="metricas">
+          <div><dt>Posição no ciclo</dt><dd><b id="pos-ciclo">—</b> / 23,0 s</dd></div>
+          <div><dt>Duração do estado</dt><dd id="dur-estado">1,0 s</dd></div>
+          <div><dt>Ciclos completos</dt><dd id="ciclos">0</dd></div>
+        </dl>
+      </div>
+
+      <div class="seguranca" id="seguranca" data-ok="true">
+        <div class="seg-cab">
+          <svg class="ico"><use href="#i-shield"/></svg>
+          <div>
+            <div class="seg-titulo" id="seg-titulo">Intertravamento OK</div>
+            <div class="seg-sub">Verificação lógica das saídas a cada atualização</div>
+          </div>
+        </div>
+        <ul class="regras" id="regras"></ul>
+        <div class="alarme" id="alarme" hidden>
+          <svg class="ico"><use href="#i-alert"/></svg>
+          <span id="alarme-texto"></span>
+        </div>
+      </div>
+
+      <div class="comandos">
+        <div class="botoes" role="group" aria-label="Comandos da simulação">
+          <button type="button" class="btn btn-primario" id="btn-iniciar"><svg class="ico"><use href="#i-play"/></svg>Iniciar</button>
+          <button type="button" class="btn" id="btn-pausar" disabled><svg class="ico"><use href="#i-pause"/></svg>Pausar</button>
+          <button type="button" class="btn" id="btn-reiniciar"><svg class="ico"><use href="#i-restart"/></svg>Reiniciar</button>
+        </div>
+        <div class="comandos-sec">
+          <div class="velocidade" role="radiogroup" aria-label="Velocidade">
+            <span class="rotulo">Velocidade</span>
+            <button type="button" role="radio" aria-checked="true" data-vel="1">1×</button>
+            <button type="button" role="radio" aria-checked="false" data-vel="2">2×</button>
+            <button type="button" role="radio" aria-checked="false" data-vel="5">5×</button>
+          </div>
+          <button type="button" class="btn btn-fantasma" id="btn-invalido" title="Força ESTADO = 9 para demonstrar o tratamento de estado inválido">Injetar estado inválido</button>
+        </div>
+        <p class="atalhos">Teclado: <kbd>Espaço</kbd> iniciar/pausar · <kbd>R</kbd> reiniciar</p>
+      </div>
+    </section>
+
+    <!-- Diagrama de tempo -->
+    <section class="painel p-diagrama" aria-labelledby="t-diag">
+      <div class="painel-cab">
+        <h2 id="t-diag">Diagrama de tempo do ciclo</h2>
+        <span class="painel-info">Nível alto = lâmpada acesa · faixas rosadas: vermelho nas duas ruas</span>
+      </div>
+      <div class="diag-wrap">
+        <svg class="diagrama" id="diagrama" viewBox="0 0 1000 300" role="img" aria-label="Diagrama de tempo das seis saídas ao longo do ciclo de 23 segundos, com cursor na posição atual"></svg>
+      </div>
+    </section>
+
+    <!-- Tabela de estados -->
+    <section class="painel p-tabela" aria-labelledby="t-tab">
+      <div class="painel-cab">
+        <h2 id="t-tab">Tabela de estados</h2>
+        <span class="painel-info">Ciclo de 23 s · partida E0 fora do ciclo</span>
+      </div>
+      <div class="tabela-wrap">
+        <table class="tabela" id="tabela-estados">
+          <thead>
+            <tr><th scope="col">Estado</th><th scope="col">Rua A</th><th scope="col">Rua B</th><th scope="col" class="num">Duração</th><th scope="col" class="num">Intervalo</th><th scope="col">Função</th></tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Saídas -->
+    <section class="painel p-saidas" aria-labelledby="t-saidas">
+      <div class="painel-cab">
+        <h2 id="t-saidas">Saídas digitais</h2>
+        <span class="painel-info">ESP32-WROOM-32 · ativas em nível alto</span>
+      </div>
+      <table class="tabela tabela-io" id="tabela-io">
+        <thead><tr><th scope="col">LED</th><th scope="col">Variável</th><th scope="col">Endereço</th><th scope="col">GPIO</th><th scope="col" class="num">Valor</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+    <!-- Eventos -->
+    <section class="painel p-eventos" aria-labelledby="t-ev">
+      <div class="painel-cab">
+        <h2 id="t-ev">Registro de eventos</h2>
+        <span class="painel-info" id="ev-contagem"></span>
+      </div>
+      <ol class="eventos" id="eventos" aria-live="polite"></ol>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p>Este painel é uma <strong>simulação comportamental</strong> escrita em JavaScript a partir da especificação: ele não executa o programa Ladder.
+      O programa Ladder foi compilado e executado separadamente no simulador do OpenPLC Editor v4.4.0. Os resultados estão em <code>06-testes/relatorio-testes.md</code>.</p>
+  </footer>
+
+  <script src="logica.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
