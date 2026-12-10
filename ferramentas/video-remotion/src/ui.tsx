@@ -42,7 +42,9 @@ export const VideoRecorte: React.FC<{
   congelar?: boolean;
   raio?: number;
   sombra?: boolean;
-}> = ({ src, inicio, taxa = 1, recorte = { x: 0, y: 0, w: 1920, h: 1080 }, caixa, congelar, raio = 14, sombra = true }) => {
+  fonte?: { w: number; h: number }; // tamanho do vídeo-fonte
+  filtro?: string;
+}> = ({ src, inicio, taxa = 1, fonte = { w: 1920, h: 1080 }, recorte = { x: 0, y: 0, w: fonte.w, h: fonte.h }, caixa, congelar, raio = 14, sombra = true, filtro }) => {
   const esc = caixa.width / recorte.w;
   const video = (
     <Video
@@ -50,7 +52,7 @@ export const VideoRecorte: React.FC<{
       trimBefore={Math.round(inicio * FPS)}
       playbackRate={taxa}
       muted
-      style={{ width: 1920 * esc, height: 1080 * esc }}
+      style={{ width: fonte.w * esc, height: fonte.h * esc, filter: filtro }}
     />
   );
   return (

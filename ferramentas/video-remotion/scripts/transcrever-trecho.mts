@@ -2,7 +2,7 @@
 import { readFile } from "node:fs/promises";
 import { loadWhisperModel, toCaptions, transcribe } from "@remotion/whisper-webgpu";
 
-const buf = await readFile("scripts/saida/n16k.wav");
+const buf = await readFile(process.env.WAV ?? "scripts/saida/n16k.wav");
 // WAV PCM 16 bits mono 16 kHz gerado pelo ffmpeg: procura o bloco "data"
 let off = 12;
 while (buf.toString("ascii", off, off + 4) !== "data") off += 8 + buf.readUInt32LE(off + 4);

@@ -41,4 +41,5 @@ compile. Pela linha de comando:
 O arquivo fica em
 `build/ESP32-DOIT DEVKIT V1/examples/Baremetal/build/esp32.esp32.esp32doit-devkit-v1/Baremetal.ino.merged.bin`.
 
-> Isto ainda é simulação. A gravação no ESP32 físico e os testes com LEDs reais continuam pendentes.
+> Isto é simulação. O mesmo firmware foi depois gravado no ESP32 real: ver a seção 3 de
+> [`06-testes/relatorio-testes.md`](../../../06-testes/relatorio-testes.md).

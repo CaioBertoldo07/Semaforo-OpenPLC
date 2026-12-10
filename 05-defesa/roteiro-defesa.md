@@ -50,12 +50,13 @@ Este painel web é uma simulação comportamental em JavaScript, para visualizar
 as mesmas expressões de intertravamento. Já no Wokwi, o que roda é o meu Ladder: compilei o projeto para o ESP32
 DOIT DEVKIT V1 no OpenPLC e carreguei o firmware no ESP32 virtual, com os LEDs nos GPIOs 18 a 25."
 
-**6. Limitações e próximos passos [3:30 – 4:00]**
+**6. Circuito físico e próximos passos [3:30 – 4:00]**
 
-"O firmware para o ESP32 já compila e rodou no ESP32 virtual. O que ainda falta é a parte física: montar o
-circuito, gravar na placa e cronometrar. Isso não foi feito, e por
-isso não declaro nenhum resultado de hardware. Também verificaria no ESP32 o que acontece com as saídas quando o
-CLP é parado, porque no simulador elas apagam."
+"Depois montei o circuito de verdade e gravei na placa o firmware que o OpenPLC compilou a partir do Ladder. Usei um
+LED azul no lugar do verde. Medindo o vídeo quadro a quadro, a Rua B ficou liberada por 7 segundos, e cada passagem
+pelo amarelo e pelo vermelho total durou 3 segundos, como programado. O vídeo cobre menos de um ciclo, então E1 e o
+ciclo completo eu não medi na placa. Como próximo passo, eu verificaria na placa o que acontece com as saídas quando
+o CLP é parado, porque no simulador elas apagam."
 
 ---
 

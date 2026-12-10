@@ -1,7 +1,7 @@
 import React from "react";
 import { AbsoluteFill, interpolate, useCurrentFrame } from "remotion";
-import { COR, FONTE, MONO, Selo, Semaforo, surge, Trecho, VideoRecorte } from "../ui";
-import { DURACAO, fo, FPS, s2o } from "../tempo";
+import { COR, FONTE, MONO, Selo, surge, Trecho, VideoRecorte } from "../ui";
+import { fo, FPS, s2o } from "../tempo";
 import wokwi from "../dados/wokwiAmostras.json";
 import { CLIP_WEB, CLIP_WOKWI, RECORTE_CIRCUITO, RECORTE_RELOGIO } from "./clips";
 
@@ -136,84 +136,6 @@ export const PainelWeb: React.FC = () => {
       <Chamada o={v >= 35.95 ? 1 : 0} left={1060} top={600} cor={COR.vermelho}>
         botão “Injetar estado inválido”
       </Chamada>
-    </AbsoluteFill>
-  );
-};
-
-// Cena 9 (áudio 228,3 s–fim): o que foi validado e o que falta.
-export const Fechamento: React.FC = () => {
-  const f = useCurrentFrame();
-  const base = s2o(228.3);
-  const L = (src: number) => fo(s2o(src) - base);
-  const fimCartao = L(244.0);
-  const item = (o: number, ok: boolean, titulo: string, det: string) => (
-    <div
-      key={titulo}
-      style={{
-        opacity: o,
-        transform: `translateX(${interpolate(o, [0, 1], [24, 0])}px)`,
-        display: "flex",
-        gap: 20,
-        alignItems: "flex-start",
-        padding: "20px 24px",
-        borderRadius: 14,
-        background: "rgba(255,255,255,0.05)",
-      }}
-    >
-      <div
-        style={{
-          width: 40,
-          height: 40,
-          borderRadius: 20,
-          flexShrink: 0,
-          display: "flex",
-          alignItems: "center",
-          justifyContent: "center",
-          fontSize: 26,
-          fontWeight: 700,
-          color: ok ? "#06210f" : COR.texto,
-          background: ok ? COR.verde : "transparent",
-          border: ok ? undefined : `2px dashed ${COR.suave}`,
-        }}
-      >
-        {ok ? "✓" : ""}
-      </div>
-      <div>
-        <div style={{ fontSize: 30, fontWeight: 700 }}>{titulo}</div>
-        <div style={{ fontSize: 22, color: COR.suave, marginTop: 4 }}>{det}</div>
-      </div>
-    </div>
-  );
-  const coluna: React.CSSProperties = { flex: 1, display: "flex", flexDirection: "column", gap: 16 };
-  const cab = (t: string, cor: string) => <div style={{ fontSize: 26, fontWeight: 700, color: cor, letterSpacing: 1, marginBottom: 6 }}>{t}</div>;
-  return (
-    <AbsoluteFill style={{ fontFamily: FONTE, color: COR.texto }}>
-      <AbsoluteFill style={{ opacity: interpolate(f, [fimCartao - 6, fimCartao + 6], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }) }}>
-        <div style={{ position: "absolute", left: 140, top: 150, width: 1640, display: "flex", gap: 60 }}>
-          <div style={coluna}>
-            {cab("FALTA (HARDWARE)", COR.amarelo)}
-            {item(surge(f, L(230.54)), false, "Montar o circuito", "protoboard, 6 LEDs e resistores de 220 Ω")}
-            {item(surge(f, L(232.54)), false, "Gravar o ESP32 real", "o mesmo firmware compilado pelo OpenPLC Editor")}
-            {item(surge(f, L(234.58)), false, "Cronometrar os tempos", "medir o ciclo de 23 s na placa")}
-            <div style={{ opacity: surge(f, L(235.92)), fontSize: 24, color: COR.suave, marginTop: 10 }}>Nenhum resultado de hardware é apresentado.</div>
-          </div>
-          <div style={coluna}>
-            {cab("VALIDADO EM SIMULAÇÃO", COR.verde)}
-            {item(surge(f, L(240.3)), true, "Simulador do OpenPLC", "21.503 amostras, 0 violações de segurança")}
-            {item(surge(f, L(242.6)), true, "ESP32 virtual (Wokwi)", "firmware do Ladder; 3.612 leituras dos LEDs, 0 violações")}
-          </div>
-        </div>
-      </AbsoluteFill>
-      <Trecho de={fimCartao} ate={DURACAO}>
-        <AbsoluteFill style={{ alignItems: "center", justifyContent: "center", opacity: surge(f - fimCartao, 0, 12) }}>
-          <div style={{ fontSize: 96, fontWeight: 700 }}>Obrigado.</div>
-          <div style={{ fontSize: 34, marginTop: 24, color: COR.suave }}>Caio Bertoldo Bezerra · UEA — Automação Industrial</div>
-          <div style={{ display: "flex", gap: 40, marginTop: 50 }}>
-            <Semaforo acesas={[0, 0, 1]} tam={30} />
-            <Semaforo acesas={[1, 0, 0]} tam={30} />
-          </div>
-        </AbsoluteFill>
-      </Trecho>
     </AbsoluteFill>
   );
 };

@@ -1,0 +1,19 @@
+{
+  "video": "hardware fisico/video-hardware.mp4",
+  "fps": 59.973,
+  "resolucao_por_borda_s": 0.017,
+  "bordas_s": {
+    "A_libera_apaga": 13.973,
+    "B_libera_acende": 16.974,
+    "B_libera_apaga": 23.977,
+    "A_libera_acende": 26.996
+  },
+  "medidas_s": {
+    "E2+E3 (programado 3 s)": 3.001,
+    "E4 (programado 7 s)": 7.003,
+    "E5+E6 (programado 3 s)": 3.018
+  },
+  "quadros_7_a_29_s": 1320,
+  "quadros_com_liberacao_nas_duas_ruas": 0,
+  "nao_medido": "E1 (o vídeo não mostra o início dele em close), E2 e E3 separados, e o ciclo completo de 23 s"
+}

@@ -110,9 +110,5 @@ executa o Ladder, mas usa as mesmas regras de intertravamento.
 
 ## Cena 9 — Fechamento (~20 s)
 
-**Na tela:** resumo do que foi validado e do que está pendente.
-
-**Fala:**
-O que ainda falta é a parte física: montar o circuito, gravar o programa no ESP32 real e cronometrar os tempos.
-Por isso, não apresento nenhum resultado de hardware. A lógica, porém, já foi validada no simulador do OpenPLC e
-no ESP32 virtual. Obrigado.
+> Substituída. No vídeo final, o fechamento é a fala 2 de [`narracao-hardware.md`](narracao-hardware.md). A cena do
+> circuito físico (fala 1) entra entre o Wokwi e o painel web.

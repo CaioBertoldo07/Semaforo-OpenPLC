@@ -2,24 +2,26 @@ import React from "react";
 import { AbsoluteFill, interpolate, staticFile, useCurrentFrame } from "remotion";
 import { Audio } from "@remotion/media";
 import { Capitulo, Fundo, Legenda, Trecho } from "./ui";
-import { DURACAO, fr } from "./tempo";
+import { DURACAO, fimPeca, fo, fr, inicioPeca } from "./tempo";
 import { Abertura } from "./cenas/abertura";
 import { Problema, Sequencia } from "./cenas/problema-sequencia";
 import { LadderCena } from "./cenas/ladder-cena";
 import { Circuito, Testes } from "./cenas/circuito-testes";
-import { Fechamento, PainelWeb, Wokwi } from "./cenas/wokwi-web-fim";
+import { PainelWeb, Wokwi } from "./cenas/wokwi-web-fim";
+import { Fechamento, Hardware } from "./cenas/hardware";
 
-// Cenas (início/fim em segundos do áudio ORIGINAL; ver tempo.ts)
-const CENAS: { de: number; ate: number | null; titulo: string | null; C: React.FC }[] = [
-  { de: 0, ate: 13.2, titulo: null, C: Abertura },
-  { de: 13.2, ate: 31.6, titulo: "O problema", C: Problema },
-  { de: 31.6, ate: 63.6, titulo: "A sequência", C: Sequencia },
-  { de: 63.6, ate: 128.6, titulo: "O programa Ladder", C: LadderCena },
-  { de: 128.6, ate: 157.6, titulo: "O circuito", C: Circuito },
-  { de: 157.6, ate: 193.5, titulo: "Testes no simulador do OpenPLC", C: Testes },
-  { de: 193.5, ate: 218.1, titulo: "O Ladder no ESP32 virtual", C: Wokwi },
-  { de: 218.1, ate: 228.3, titulo: "Painel supervisório web", C: PainelWeb },
-  { de: 228.3, ate: null, titulo: "O que foi validado e o que falta", C: Fechamento },
+// Cenas, com início/fim em frames do vídeo final (fr: segundos da gravação principal; peças: ver dados/pecas.json)
+const CENAS: { de: number; ate: number; titulo: string | null; C: React.FC }[] = [
+  { de: 0, ate: fr(13.2), titulo: null, C: Abertura },
+  { de: fr(13.2), ate: fr(31.6), titulo: "O problema", C: Problema },
+  { de: fr(31.6), ate: fr(63.6), titulo: "A sequência", C: Sequencia },
+  { de: fr(63.6), ate: fr(128.6), titulo: "O programa Ladder", C: LadderCena },
+  { de: fr(128.6), ate: fr(157.6), titulo: "O circuito", C: Circuito },
+  { de: fr(157.6), ate: fr(193.5), titulo: "Testes no simulador do OpenPLC", C: Testes },
+  { de: fr(193.5), ate: fo(fimPeca(3)), titulo: "O Ladder no ESP32 virtual", C: Wokwi },
+  { de: fo(inicioPeca(4)), ate: fo(fimPeca(5)), titulo: "O circuito físico", C: Hardware },
+  { de: fo(inicioPeca(6)), ate: fo(fimPeca(6)), titulo: "Painel supervisório web", C: PainelWeb },
+  { de: fo(inicioPeca(7)), ate: DURACAO, titulo: "Conclusão", C: Fechamento },
 ];
 
 /** Transição curta entre cenas (escurece e clareia). */
@@ -33,8 +35,7 @@ export const Apresentacao: React.FC = () => (
   <AbsoluteFill>
     <Fundo />
     {CENAS.map((c, i) => {
-      const de = i === 0 ? 0 : fr(c.de);
-      const ate = c.ate === null ? DURACAO : fr(c.ate);
+      const { de, ate } = c;
       return (
         <Trecho key={i} de={de} ate={ate} nome={c.titulo ?? "Abertura"}>
           <c.C />

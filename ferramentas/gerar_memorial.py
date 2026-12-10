@@ -5,7 +5,8 @@ Saída: 04-documentacao/Memorial-Descritivo.pdf e 04-documentacao/Memorial-Descr
 Requer: playwright (Chrome instalado), python-docx, pillow, pymupdf.
 
 Os números de testes citados são lidos de 06-testes/resultados-simulacao.json (execução real do Ladder compilado)
-e de 03-simulacao/simulador-web/testes/capturas/resultado.json; nada é digitado à mão.
+de 03-simulacao/simulador-web/testes/capturas/resultado.json e de 06-testes/resultado-video-hardware.json (medição
+do vídeo do circuito físico); nada é digitado à mão.
 """
 from __future__ import annotations
 
@@ -35,6 +36,9 @@ assert all(len(set(v["medidas"])) == 1 for v in A["duracoes_por_estado_ms"].valu
 CICLO = A["ciclos_completos_ms"]
 assert len(set(CICLO)) == 1
 INJ = B["injecoes"]
+HW = json.loads((RAIZ / "06-testes/resultado-video-hardware.json").read_text(encoding="utf-8"))
+HW_M = HW["medidas_s"]
+HW_E4, HW_T1, HW_T2 = HW_M["E4 (programado 7 s)"], HW_M["E2+E3 (programado 3 s)"], HW_M["E5+E6 (programado 3 s)"]
 
 
 def ms(v):
@@ -43,6 +47,10 @@ def ms(v):
 
 def br(n):
     return f"{n:,}".replace(",", ".")
+
+
+def s2(v):
+    return f"{v:.2f}".replace(".", ",") + " s"
 
 
 # ----------------------------------------------------------------------------- figuras auxiliares
@@ -63,6 +71,7 @@ FIGS = {
     "ladder13": FIG / "ladder-grupos-1-3.png",
     "ladder46": FIG / "ladder-grupos-4-6.png",
     "web": FIG / "simulador-web.png",
+    "hardware": RAIZ / "06-testes/hardware/quadros-video-hardware.png",
 }
 
 inj_txt = ", ".join(i["acao"].split("=")[1] for i in INJ)
@@ -107,7 +116,8 @@ CONTEUDO = [
     ("h2", "4.1 Materiais"),
     ("tabela", ["Qtd.", "Componente", "Observação"], [
         ["1", "ESP32 DevKit V1 (ESP32-WROOM-32)", "Alimentação e gravação pela USB"],
-        ["6", "LED 5 mm (2 vermelhos, 2 amarelos, 2 verdes)", "Um conjunto de três por rua"],
+        ["6", "LED 5 mm (2 vermelhos, 2 amarelos, 2 verdes)", "Um conjunto de três por rua. Na montagem "
+                                                             "física, azul no lugar do verde (falta de LED verde)"],
         ["6", "Resistor 220 Ω, 1/4 W", "Um em série com cada LED"],
         ["1", "Protoboard (830 furos) e jumpers", "Jumpers macho-fêmea se o ESP32 ficar fora da protoboard"],
     ], [10, 48, 42]),
@@ -209,10 +219,26 @@ CONTEUDO = [
         "Wokwi no site wokwi.com (projeto não salvo): 4 ciclos de 23,00 s no monitor serial; 3.787 leituras dos "
         "LEDs na página, sem nenhuma ocorrência de verde ou amarelo nas duas ruas.",
     ]),
-    ("h2", "8.4 Testes físicos"),
-    ("nota", "PENDENTE. A montagem física, a gravação no ESP32 e as medições em hardware não foram realizadas. "
-             "Nenhum resultado físico é declarado neste memorial. O roteiro de testes físicos (F1 a F10) está em "
-             "06-testes/relatorio-testes.md."),
+    ("h2", "8.4 Circuito físico"),
+    ("p", "O circuito foi montado em protoboard com o ESP32 DevKit alimentado pela USB, seis LEDs e um resistor de "
+          "220 Ω por LED. Segundo o autor, foi gravado na placa o firmware que o OpenPLC Editor compilou a partir do "
+          "Ladder (seção 8.2). Por falta de LED verde, foi usado um LED azul para indicar a rua liberada. O "
+          f"funcionamento foi filmado com o celular a {HW['fps']:.0f} quadros/s. Um script em OpenCV "
+          "(06-testes/medir_video_hardware.py) detectou, quadro a quadro, quando o LED azul de cada rua acendia e "
+          f"apagava, com resolução de {HW['resolucao_por_borda_s'] * 1000:.0f} ms por borda."),
+    ("tabela", ["Medida", "Programado", "Medido no vídeo"], [
+        ["E4 — Rua B liberada", "7 s", s2(HW_E4)],
+        ["E2 + E3 — amarelo da Rua A e vermelho total", "3 s", s2(HW_T1)],
+        ["E5 + E6 — amarelo da Rua B e vermelho total", "3 s", s2(HW_T2)],
+        ["Quadros com as duas ruas liberadas", "0",
+         f"{HW['quadros_com_liberacao_nas_duas_ruas']} em {br(HW['quadros_7_a_29_s'])}"],
+    ], [50, 20, 30]),
+    ("fig", "hardware", "Figura 7 — Quadros do vídeo do circuito físico: Rua A liberada (LED azul), amarelo da "
+                        "Rua A, Rua B liberada e amarelo da Rua B.", 92),
+    ("p", "Não foram medidos no hardware: E1, porque o vídeo cobre menos de um ciclo; o amarelo e o vermelho total "
+          "separadamente; o ciclo completo de 23 s; e a partida (E0). Os testes pelo depurador na placa (pinos, "
+          "estado inválido, STOP/RUN), a corrente dos LEDs e o reset também não foram feitos. O roteiro completo "
+          "(F1 a F10) e o estado de cada item estão em 06-testes/relatorio-testes.md."),
 
     ("h1", "9. Simulador web (supervisório)"),
     ("p", "Painel em HTML/CSS/JS puro, ao estilo de uma IHM/SCADA. Mostra o cruzamento com os dois semáforos, o "
@@ -220,15 +246,16 @@ CONTEUDO = [
           "reiniciar, a injeção de estado inválido, o diagrama de tempo com cursor, a tabela de estados, as "
           "saídas %QX/GPIO e o registro de eventos. Ele reproduz o comportamento especificado e não executa o "
           "programa Ladder."),
-    ("fig", "web", "Figura 7 — Simulador web em E4 (Rua B liberada), 15,5 s do ciclo.", 88),
+    ("fig", "web", "Figura 8 — Simulador web em E4 (Rua B liberada), 15,5 s do ciclo.", 88),
 
     ("h1", "10. Limitações e pendências"),
     ("ul", [
-        "Montagem física, gravação e medições no ESP32: pendentes.",
+        "Testes físicos incompletos: o vídeo cobre menos de um ciclo (E1, o ciclo completo e a partida não foram "
+        "medidos na placa), e os testes pelo depurador no ESP32 real não foram feitos.",
+        "No circuito físico, o LED verde foi substituído por um azul.",
         "No simulador, o STOP do CLP deixa todas as saídas em 0 (LEDs apagados), e não em vermelho. No Wokwi, "
         "o boot do ESP32 também deixa os LEDs apagados por ~1,3 s. As duas situações precisam ser verificadas na "
         "placa real.",
-        "O ESP32 do Wokwi é virtual: a execução nele não substitui os testes físicos.",
     ]),
 
     ("h1", "11. Conclusão"),
@@ -237,7 +264,9 @@ CONTEUDO = [
           "intertravamento em "
           f"{br(N_AMOSTRAS)} amostras. A estrutura em estado único com permissões calculadas antes das saídas torna "
           "o vermelho o estado padrão diante de qualquer condição não prevista. O firmware para o ESP32 compila "
-          "e rodou no ESP32 virtual do Wokwi com os pinos corretos. A validação em hardware é a próxima etapa."),
+          "e rodou no ESP32 virtual do Wokwi com os pinos corretos. Gravado na placa real, acendeu os LEDs na "
+          f"sequência especificada, com a Rua B liberada por {s2(HW_E4)} e as transições em {s2(HW_T1)} e "
+          f"{s2(HW_T2)}, medidas no vídeo. Falta completar os testes físicos de ciclo completo, partida e STOP."),
 ]
 
 

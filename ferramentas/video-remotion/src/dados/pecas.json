@@ -1,0 +1,16 @@
+{
+  "comentario": "Trilha da narração na ordem do vídeo final. n = public/narracao.wav (gravação principal), h = public/narracao-hardware.wav (falas do circuito físico), s = silêncio. Tempos em segundos de cada gravação.",
+  "lead": 0.5,
+  "outro": 3.5,
+  "ganho_h_db": -1.1,
+  "pecas": [
+    { "f": "n", "a": 0.0, "b": 82.24 },
+    { "f": "n", "a": 83.58, "b": 116.95 },
+    { "f": "n", "a": 119.25, "b": 159.965 },
+    { "f": "n", "a": 161.0, "b": 218.1 },
+    { "f": "h", "a": 0.0, "b": 37.3 },
+    { "f": "s", "dur": 2.6 },
+    { "f": "n", "a": 218.1, "b": 228.3 },
+    { "f": "h", "a": 37.3, "b": 47.9265 }
+  ]
+}

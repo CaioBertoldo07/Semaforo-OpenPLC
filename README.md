@@ -37,8 +37,9 @@ Projeto da disciplina de Automação Industrial (UEA): semáforo de duas vias, R
   simulador-web/                 painel supervisório (abrir index.html) — simulação comportamental
   wokwi/                         diagram.json; firmware-ladder/ (o Ladder compilado p/ ESP32); sketch comportamental
 04-documentacao/                 Memorial-Descritivo.pdf e .docx
-05-defesa/                       roteiro de apresentação e perguntas com respostas
-06-testes/                       relatório de testes, traços de execução e script de análise
+05-defesa/                       roteiro, narração, perguntas com respostas; video/apresentacao.mp4
+06-testes/                       relatório de testes, traços de execução, scripts de análise e medição do vídeo físico
+hardware fisico/                 vídeo do circuito real (ESP32 + LEDs na protoboard)
 ferramentas/                     geradores dos diagramas e do memorial; ferramentas ligadas ao OpenPLC Editor
 diagrama-de-tempo/               diagrama de referência original
 ```
@@ -56,7 +57,8 @@ diagrama-de-tempo/               diagrama de referência original
 ## Gravação no ESP32 (passos para a montagem física)
 
 > Os passos 1 e 2 já estão feitos no projeto, e a compilação para o ESP32 foi conferida
-> (`01-programacao/compilacao/compilacao-esp32.json`). Os passos 3 e 4 **não foram executados**.
+> (`01-programacao/compilacao/compilacao-esp32.json`). O autor gravou a placa e montou o circuito (passos 3 e 4).
+> Dos testes F1–F10, só F5 e F6 foram feitos, e de forma parcial, pelo vídeo (ver o relatório).
 
 1. Instale o pacote de placa **Espressif boards** pelo gerenciador de pacotes do editor. Nesta máquina ele já
    está instalado (com.openplc.espressif 2.3.0, núcleo esp32 3.3.10). Em **Device**, a placa é a
@@ -92,15 +94,20 @@ diagrama-de-tempo/               diagrama de referência original
 | Wokwi no site wokwi.com (sketch comportamental, projeto não salvo) | 4 ciclos de 23,00 s no monitor serial; 3.787 leituras dos LEDs, **0** conflitos entre ruas |
 | Compilação para o **ESP32-DOIT DEVKIT V1** (pacote oficial Espressif boards 2.3.0) | `Compilation complete`, código de saída 0; `PINMASK_DOUT 18, 19, 21, 22, 23, 25`; 69 % da flash |
 | **Ladder no ESP32 virtual do Wokwi** (firmware do OpenPLC) | Partida em E0 (~1 s de vermelho total), ciclo de ≈ 23,1 s, 3.612 leituras dos LEDs, **0** conflitos entre ruas |
-| **Hardware físico** | **Pendente: não montado, não gravado, não medido** |
+| **Hardware físico** (ESP32 real, LED azul no lugar do verde; medido quadro a quadro no vídeo a 60 fps) | Sequência correta; E4 = **7,00 s**; amarelo + vermelho total = **3,00 s** e **3,02 s**; **0** quadros com as duas ruas liberadas em 1.320. E1, o ciclo completo e a partida não foram medidos |
 
 Detalhes: [`06-testes/relatorio-testes.md`](06-testes/relatorio-testes.md).
 
 ## Limitações e pendências
 
-- **Montagem física e testes em hardware:** não realizados. Nenhum resultado físico é declarado.
-- **Gravação no ESP32 físico:** não realizada. A compilação para o ESP32 e a execução no ESP32 virtual do Wokwi
-  foram feitas.
+- **Testes em hardware incompletos.** O circuito foi montado, o firmware do OpenPLC foi gravado na placa e o
+  funcionamento foi gravado em vídeo, mas o vídeo cobre menos de um ciclo. Não foram medidos:
+  - E1;
+  - os estados de amarelo e de vermelho total separadamente;
+  - o ciclo completo e a partida.
+
+  Também não foram feitos os testes com o depurador (F7–F9), a corrente dos LEDs nem o reset (F10).
+- **LED azul:** no circuito físico foi usado um LED azul no lugar do verde, por falta de LED verde.
 - **Partida do ESP32:** no Wokwi, as saídas ficam em 0 (tudo apagado) por ~1,3 s durante o boot, antes de o CLP
   começar a varrer. Confira isso no hardware.
 - **OpenPLC Editor:** o Ladder foi gerado, testado e simulado com o código-fonte oficial da v4.4.0 (ver

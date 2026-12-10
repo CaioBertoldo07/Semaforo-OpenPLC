@@ -70,20 +70,27 @@ No OpenPLC, o endereço é abstrato. Quem liga o endereço ao pino é o **mapeam
 Mapping no editor). No projeto estão cadastradas as saídas 18, 19, 21, 22, 23 e 25, nessa ordem, para %QX0.0 a
 %QX0.5. O mapeamento padrão do pacote ESP32 é outro: ele põe as saídas nos GPIOs 2, 4, 5, 12… Na compilação, o
 editor gera `PINMASK_DOUT 18, 19, 21, 22, 23, 25`, e o runtime escreve `%QX0.i` no i-ésimo pino dessa lista. No
-Wokwi, os LEDs certos acenderam. No hardware, isso ainda deve ser conferido (teste F7).
+Wokwi, os LEDs certos acenderam. Na placa real, a sequência gravada em vídeo também bate com esse mapeamento.
+Mas não forcei cada saída pelo depurador para conferir pino a pino (teste F7).
 
 **14. O que acontece se faltar energia ou o ESP32 reiniciar?**
 ESTADO tem valor inicial 0 e não é persistente, então o programa sempre reinicia em E0 (vermelho total). Testado no
-simulador com duas partidas a frio e com STOP/RUN; no hardware ainda é pendente.
+simulador com duas partidas a frio e com STOP/RUN. Na placa real, não gravei a partida nem testei o reset.
 
 ## Sobre validação
 
-**15. Como você sabe que o Ladder funciona se não montou o circuito?**
-O programa foi compilado pelo próprio OpenPLC Editor (v4.4.0) e executado no simulador oficial dele, que roda o
-mesmo código gerado pelo compilador. Li as variáveis pelo depurador oficial, a cada 10 ms, durante 4 ciclos, com
-injeção de falhas e STOP/RUN — 21.503 amostras, nenhuma violação. O que **não** está provado é o hardware: fiação,
-gravação na placa real e o comportamento das saídas no STOP e durante o boot. Isso está explicitamente
-pendente. O firmware para o ESP32 compila e rodou no ESP32 virtual do Wokwi com os pinos certos.
+**15. Como você sabe que o Ladder funciona?**
+Testei em três etapas:
+- **Simulador do OpenPLC Editor (v4.4.0).** O programa foi compilado pelo próprio editor e rodou no simulador
+  oficial, que executa o mesmo código gerado pelo compilador. Li as variáveis pelo depurador oficial a cada 10 ms,
+  durante 4 ciclos, com injeção de falhas e STOP/RUN: 21.503 amostras e nenhuma violação.
+- **ESP32 virtual do Wokwi.** O firmware compilado para o ESP32 rodou com os pinos certos.
+- **Circuito físico.** Gravei a placa com esse firmware e filmei os LEDs a 60 quadros por segundo. Medindo quadro a
+  quadro, a Rua B ficou liberada por 7,00 s, as transições duraram 3,00 s e 3,02 s, e nenhum quadro mostrou as duas
+  ruas liberadas.
+
+O vídeo cobre menos de um ciclo. Na placa real, não medi E1, o ciclo completo, a partida nem o comportamento das
+saídas no STOP.
 
 **16. O simulador web executa o seu Ladder?**
 Não. É uma simulação comportamental em JavaScript, feita para visualização. Ela usa as mesmas expressões de
@@ -95,7 +102,7 @@ Sim. Compilei o projeto no OpenPLC Editor para a placa ESP32-DOIT DEVKIT V1, o q
 OpenPLC com o meu Ladder embutido. Depois carreguei esse firmware no ESP32 virtual do Wokwi, com a mesma montagem
 do `diagram.json`. Resultado: partida com 1 s de vermelho nas duas ruas, ciclo de cerca de 23,1 s e nenhuma
 leitura com as duas ruas liberadas. Antes disso, havia um sketch C++ apenas comportamental para o Wokwi, que
-continua na pasta como alternativa. Ainda assim é um ESP32 virtual: o teste na placa real está pendente.
+continua na pasta como alternativa. Depois gravei o mesmo firmware no ESP32 real (pergunta 21).
 
 **18. Qual a diferença entre o Ladder e o arquivo semaforo.st?**
 O `.st` foi **gerado pelo transpilador do OpenPLC Editor** a partir do Ladder, como material extra para leitura. O
@@ -104,10 +111,26 @@ programa oficial é o Ladder. As variáveis `_TMP_*` do ST são criadas pelo edi
 **19. O que você melhoraria?**
 (1) Botão de pedestre e modo noturno (amarelo piscante) como novos estados; (2) supervisão do STOP para manter
 vermelho no hardware (por exemplo, um relé de segurança externo ou LEDs vermelhos ligados por lógica negada);
-(3) compensar os 20 ms de varredura nos TON se o tempo exato fosse requisito; (4) testes físicos com registro em
-vídeo.
+(3) compensar os 20 ms de varredura nos TON se o tempo exato fosse requisito; (4) completar os testes físicos: filmar
+três ciclos inteiros e a partida, e testar STOP, reset e estado inválido pelo depurador na placa real.
 
 **20. Por que o OpenPLC Editor foi executado a partir do código-fonte?**
 No início, o instalador oficial estava bloqueado pelo Controle Inteligente de Aplicativos do Windows desta
 máquina. Por isso usei o código-fonte oficial da mesma versão (v4.4.0). Depois instalei o editor pelo instalador
 oficial, e a versão instalada compilou o mesmo projeto sem erros. O arquivo é o formato nativo do editor.
+
+**21. Você testou na placa real? Como mediu os tempos?**
+Sim. Montei o ESP32 com os seis LEDs na protoboard e gravei na placa o firmware que o OpenPLC Editor compilou a
+partir do Ladder. Filmei com o celular a 60 quadros por segundo. Depois um script em OpenCV
+(`06-testes/medir_video_hardware.py`) encontrou, quadro a quadro, quando o LED de liberação de cada rua acendia e
+apagava, com resolução de cerca de 17 ms. Os resultados:
+- Rua B liberada por 7,00 s;
+- amarelo + vermelho total por 3,00 s, na passagem de A para B;
+- amarelo + vermelho total por 3,02 s, na passagem de B para A;
+- 0 quadros com as duas ruas liberadas.
+
+O vídeo cobre menos de um ciclo, por isso E1 e o ciclo de 23 s não foram medidos no hardware.
+
+**22. Por que o LED da rua liberada é azul?**
+Não tinha LED verde na hora da montagem, então usei um azul nas duas ruas. A lógica, os pinos e o resistor são os
+mesmos: só muda a cor da lâmpada. Num semáforo de verdade seria verde.

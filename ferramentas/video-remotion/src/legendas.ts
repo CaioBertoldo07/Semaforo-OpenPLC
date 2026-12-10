@@ -1,7 +1,7 @@
 // Legendas: frases transcritas da narração (Whisper large-v3-turbo, local) e revisadas à mão.
 // Tempos em segundos do áudio original; cada frase é quebrada em páginas de até ~84 caracteres,
 // com o tempo dividido proporcionalmente ao número de caracteres.
-import { s2o } from "./tempo";
+import { h2o, s2o } from "./tempo";
 
 const FRASES: [number, number, string][] = [
   [0.7, 4.32, "Olá, eu sou Caio Bertoldo e esse é meu projeto de Automação Industrial na UEA:"],
@@ -40,10 +40,19 @@ const FRASES: [number, number, string][] = [
   [214.18, 217.26, "As duas ruas nunca ficaram liberadas ao mesmo tempo."],
   [218.5, 221.98, "Também fiz um painel supervisório web para visualizar o funcionamento."],
   [222.3, 227.62, "Ele é uma simulação em JavaScript e não executa o Ladder, mas usa as mesmas regras de intertravamento."],
-  [228.7, 235.48, "O que falta ainda é a parte física: montar o circuito, gravar o programa no ESP32 real e cronometrar os tempos."],
-  [235.92, 238.14, "Por isso, não apresento nenhum resultado de hardware."],
-  [238.5, 243.74, "A lógica, porém, já foi validada no simulador do OpenPLC e no ESP32 virtual."],
-  [244.08, 244.32, "Obrigado."],
+];
+
+// Falas do circuito físico (public/narracao-hardware.ogg), tempos dessa gravação. Transcritas com o mesmo Whisper e
+// revisadas à mão.
+const FRASES_HW: [number, number, string][] = [
+  [0.8, 7.6, "Depois do simulador, montei o circuito de verdade: o ESP32 ligado ao computador pelo USB e os seis LEDs na protoboard,"],
+  [8.08, 10.6, "cada um com seu resistor de 220 Ω."],
+  [10.78, 16.9, "Gravei na placa o mesmo firmware que o OpenPLC Editor compilou a partir do Ladder."],
+  [17.08, 21.2, "Como não tinha LED verde, usei um LED azul para indicar a rua liberada."],
+  [21.72, 28.6, "Aqui dá pra ver a sequência: a Rua A liberada, o amarelo, as duas no vermelho e então a Rua B."],
+  [28.96, 36.7, "Medindo pelo vídeo, quadro a quadro, a Rua B ficou liberada por 7 segundos, e cada passagem pelo amarelo e pelo vermelho nas duas durou 3 segundos, como programado."],
+  [37.92, 46.4, "Com isso, o semáforo foi testado em três etapas: no simulador do OpenPLC, no ESP32 virtual e no circuito físico."],
+  [47.34, 47.9, "Obrigado."],
 ];
 
 const MAX = 84;
@@ -70,16 +79,18 @@ export type Pagina = { texto: string; ini: number; fim: number }; // segundos do
 
 export const PAGINAS: Pagina[] = (() => {
   const out: Pagina[] = [];
-  for (const [a, b, texto] of FRASES) {
+  const todas = [...FRASES.map((x) => [...x, s2o] as const), ...FRASES_HW.map((x) => [...x, h2o] as const)];
+  for (const [a, b, texto, conv] of todas) {
     const pags = paginar(texto);
     const total = pags.reduce((s, p) => s + p.length, 0);
     let t = a;
     for (const p of pags) {
       const d = ((b - a) * p.length) / total;
-      out.push({ texto: p, ini: s2o(t), fim: s2o(t + d) });
+      out.push({ texto: p, ini: conv(t), fim: conv(t + d) });
       t += d;
     }
   }
+  out.sort((x, y) => x.ini - y.ini);
   // mantém a legenda na tela até a próxima, se a pausa for curta (evita piscar)
   for (let i = 0; i < out.length; i++) {
     const prox = out[i + 1]?.ini ?? out[i].fim + 1.2;

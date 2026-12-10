@@ -6,10 +6,11 @@ Os testes estão separados em três grupos, porque cada um prova uma coisa difer
 |---|---|---|
 | **1. Programa Ladder** | O próprio projeto OpenPLC, compilado pelo OpenPLC Editor v4.4.0 e executado no simulador oficial do editor; também compilado para o ESP32 e executado no ESP32 virtual do Wokwi | A lógica Ladder entregue funciona como especificado, inclusive no firmware do ESP32 |
 | **2. Simulações comportamentais** | Reimplementações em JavaScript (simulador web) e C++ (sketch do Wokwi) | As ferramentas de apresentação mostram o mesmo comportamento especificado |
-| **3. Hardware físico** | ESP32 + LEDs na protoboard | **Pendente**: nada foi montado nem medido |
+| **3. Hardware físico** | ESP32 real + 6 LEDs na protoboard, gravado em vídeo com o celular | O firmware gerado pelo OpenPLC a partir do Ladder acende os LEDs na sequência certa e com os tempos de E4 e das transições medidos no vídeo |
 
-Todos os resultados abaixo vêm de execuções feitas nesta máquina (Windows 11, Node 24, Python 3, Chrome).
-Nenhum teste físico foi realizado, e nenhum resultado físico é declarado.
+Os resultados dos grupos 1 e 2 vêm de execuções feitas nesta máquina (Windows 11, Node 24, Python 3, Chrome). Os
+do grupo 3 vêm do vídeo do circuito real gravado pelo autor (`hardware fisico/video-hardware.mp4`), medido quadro a
+quadro. A seção 3 separa o que foi medido do que não foi.
 
 ---
 
@@ -146,7 +147,7 @@ pode usar no editor.
 **Observação importante.** No simulador do editor, o comando STOP deixou **todas as saídas em 0**, e não em
 vermelho nas duas ruas. Quando o CLP é parado, o programa não executa e, portanto, não pode impor vermelho. Esse é
 um comportamento do runtime. Ainda não se sabe se o runtime do ESP32 mantém ou zera as saídas no STOP: isso precisa
-ser verificado no hardware. Ao voltar a RUN, o programa reiniciou em E0, o que é seguro.
+ser verificado no hardware (teste F9, ainda não feito). Ao voltar a RUN, o programa reiniciou em E0, o que é seguro.
 
 #### Cobertura dos requisitos de segurança
 
@@ -186,8 +187,8 @@ foram lidos na página. Como a simulação rodou a ~30 % da velocidade real, a r
 | Rua sem lâmpada com o CLP rodando | 0 |
 | Trocas de estado | 1 a 4 leituras (≤ ~70 ms) com duas lâmpadas da mesma rua, como no sketch (2.3); compatível com o esmaecimento do LED no Wokwi; não medido nos pinos |
 
-Este teste roda o **programa Ladder** compilado para o ESP32, mas em um ESP32 **virtual**: ele não substitui os
-testes físicos da seção 3.
+Este teste roda o **programa Ladder** compilado para o ESP32, mas em um ESP32 **virtual**. O teste na placa real
+está na seção 3.
 
 ---
 
@@ -246,23 +247,73 @@ Capturas: `03-simulacao/simulador-web/testes/capturas/` (1440, 1024 e 390 px).
 
 ---
 
-## 3. Testes físicos (pendentes)
+## 3. Testes físicos
 
-**Nenhum teste físico foi executado.** O roteiro abaixo serve para quando a montagem existir. Preencha a coluna
-"Resultado" apenas com o que for observado ou medido.
+### 3.1 Montagem e gravação
+
+- **Circuito:** ESP32 DevKit na protoboard, alimentado pela USB do computador, e 6 LEDs (um conjunto de três por
+  rua), cada um com resistor de 220 Ω. Rua A à esquerda e Rua B à direita.
+- **LED azul no lugar do verde.** O autor não tinha LED verde e usou um azul nas duas ruas para indicar a rua
+  liberada. A lógica e os pinos são os mesmos.
+- **Firmware:** segundo o autor, foi gravado na placa o mesmo firmware que o OpenPLC Editor compilou a partir do
+  Ladder (placa ESP32-DOIT DEVKIT V1, seção 1.5). O log do upload não foi guardado no repositório.
+
+### 3.2 Medição pelo vídeo
+
+- **Vídeo:** `hardware fisico/video-hardware.mp4`, 33,3 s, 832 × 464, 59,97 quadros/s, gravado com o celular.
+- **Ferramenta:** `python 06-testes/medir_video_hardware.py` (OpenCV). Em cada quadro, o script conta os pixels azuis
+  brilhantes (matiz 100–150) na metade esquerda (Rua A) e na direita (Rua B) da região dos LEDs. Depois encontra os
+  quadros em que cada LED azul acende ou apaga.
+- **Resolução:** um quadro (≈ 17 ms) por borda.
+- **Resultado:** `06-testes/resultado-video-hardware.json`.
+
+| Borda detectada (tempo no vídeo) | Instante |
+|---|---|
+| Rua A deixa de estar liberada (azul A apaga) | 13,973 s |
+| Rua B é liberada (azul B acende) | 16,974 s |
+| Rua B deixa de estar liberada (azul B apaga) | 23,977 s |
+| Rua A é liberada de novo (azul A acende) | 26,996 s |
+
+| Medida | Programado | Medido no vídeo | Resultado |
+|---|---|---|---|
+| E4 (Rua B liberada) | 7 s | **7,00 s** (7,003) | Aprovado |
+| E2 + E3 (amarelo A + vermelho total) | 3 s | **3,00 s** (3,001) | Aprovado |
+| E5 + E6 (amarelo B + vermelho total) | 3 s | **3,02 s** (3,018) | Aprovado |
+| Quadros com as duas ruas liberadas (azul A e azul B acesos) | 0 | **0** em 1.320 quadros (7 a 29 s) | Aprovado |
+
+A diferença de até 20 ms está dentro de uma varredura (20 ms, seção 1.4) mais um quadro de vídeo.
+
+**Sequência observada.** Nos quadros do vídeo, a ordem das lâmpadas é a da tabela de estados:
+- Rua A liberada com a Rua B em vermelho;
+- Rua A em amarelo;
+- as duas ruas em vermelho;
+- Rua B liberada;
+- Rua B em amarelo;
+- Rua A liberada de novo.
+
+Figura: `06-testes/hardware/quadros-video-hardware.png` (quadros em 10, 15, 19 e 24,5 s).
+
+**Não medido:**
+- a duração de E1, porque o vídeo não mostra um E1 inteiro;
+- E2, E3, E5 e E6 separadamente: o script só detecta os LEDs azuis, então as medidas pegam amarelo + vermelho
+  total juntos;
+- o ciclo completo de 23 s;
+- a partida (E0) e o boot da placa.
+
+### 3.3 Roteiro de testes físicos
 
 | # | Teste | Como fazer | Critério | Resultado |
 |---|---|---|---|---|
-| F1 | Continuidade e polaridade | Multímetro em continuidade; LED com o cátodo no GND | Sem curto entre GPIOs; LEDs orientados corretamente | — |
-| F2 | Corrente por LED | Multímetro em série, com o LED aceso | ≈ 5–7 mA; ≤ 12 mA por pino | — |
-| F3 | Gravação | OpenPLC Editor (placa ESP32-DOIT DEVKIT V1 e mapeamento já no projeto) → porta COM → Upload | Upload sem erro | — |
-| F4 | Partida | Ligar o ESP32 pela USB | Anotar o estado dos LEDs durante o boot (no Wokwi: ~1,3 s apagados); depois 1 s de vermelho nas duas ruas e A verde | — |
-| F5 | Tempos | Cronometrar (vídeo a 30 fps ou mais) 3 ciclos | E1 ≈ 10 s, E2 ≈ 2 s, E3 ≈ 1 s, E4 ≈ 7 s, E5 ≈ 2 s, E6 ≈ 1 s; ciclo ≈ 23 s | — |
-| F6 | Intertravamento visual | Observar 3 ciclos | Nunca verde/amarelo nas duas ruas; sempre 1 LED por rua | — |
-| F7 | Correspondência de pinos | Forçar cada `%QX0.x` pelo depurador | Acende o LED do GPIO esperado | — |
-| F8 | Estado inválido | Forçar `ESTADO = 9` pelo depurador | Vermelho nas duas ruas; volta a E0/E1 ao liberar | — |
-| F9 | STOP/RUN | Parar e reiniciar o CLP | Registrar o estado das saídas no STOP; reinício em E0 | — |
-| F10 | Reset/queda de energia | Botão EN ou desligar a USB | Reinício em E0 com vermelho total | — |
+| F1 | Continuidade e polaridade | Multímetro em continuidade; LED com o cátodo no GND | Sem curto entre GPIOs; LEDs orientados corretamente | Não registrado (os 6 LEDs acendem no vídeo) |
+| F2 | Corrente por LED | Multímetro em série, com o LED aceso | ≈ 5–7 mA; ≤ 12 mA por pino | Não medido |
+| F3 | Gravação | OpenPLC Editor (placa ESP32-DOIT DEVKIT V1 e mapeamento já no projeto) → porta COM → Upload | Upload sem erro | Feito pelo autor (3.1); log não guardado |
+| F4 | Partida | Ligar o ESP32 pela USB | Anotar o estado dos LEDs durante o boot (no Wokwi: ~1,3 s apagados); depois 1 s de vermelho nas duas ruas e A verde | Não registrado |
+| F5 | Tempos | Cronometrar (vídeo a 30 fps ou mais) 3 ciclos | E1 ≈ 10 s, E2 ≈ 2 s, E3 ≈ 1 s, E4 ≈ 7 s, E5 ≈ 2 s, E6 ≈ 1 s; ciclo ≈ 23 s | **Parcial:** E4 = 7,00 s; E2+E3 = 3,00 s; E5+E6 = 3,02 s (1 ciclo parcial, vídeo a 60 fps) |
+| F6 | Intertravamento visual | Observar 3 ciclos | Nunca verde/amarelo nas duas ruas; sempre 1 LED por rua | **Parcial:** 0 quadros com as duas ruas liberadas em 1.320; sequência correta nos quadros conferidos (menos de 1 ciclo) |
+| F7 | Correspondência de pinos | Forçar cada `%QX0.x` pelo depurador | Acende o LED do GPIO esperado | Não feito pelo depurador; a sequência no vídeo é compatível com o mapeamento |
+| F8 | Estado inválido | Forçar `ESTADO = 9` pelo depurador | Vermelho nas duas ruas; volta a E0/E1 ao liberar | Não feito |
+| F9 | STOP/RUN | Parar e reiniciar o CLP | Registrar o estado das saídas no STOP; reinício em E0 | Não feito |
+| F10 | Reset/queda de energia | Botão EN ou desligar a USB | Reinício em E0 com vermelho total | Não feito |
 
 ---
 
@@ -276,4 +327,7 @@ python 06-testes/analisar_tracos.py                     # reanalisa os traços g
 node --test 03-simulacao/simulador-web/testes/logica.test.js
 python 03-simulacao/simulador-web/testes/verificar_navegador.py
 python 03-simulacao/wokwi/verificar_diagrama.py
+
+# Grupo 3 (requer opencv-python)
+python 06-testes/medir_video_hardware.py
 ```

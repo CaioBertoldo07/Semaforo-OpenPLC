@@ -65,4 +65,4 @@ A biblioteca de peças do Wokwi não tem protoboard. A vista de montagem em prot
     de diferença. É uma interpretação: os pinos não foram medidos.
 - **Ladder no Wokwi:** ver [`firmware-ladder/`](firmware-ladder/README.md). Ciclo de ≈ 23,1 s, partida em E0 e
   0 conflitos entre as ruas.
-- **Não verificado:** o hardware físico.
+- **Hardware físico:** ver a seção 3 de [`06-testes/relatorio-testes.md`](../../06-testes/relatorio-testes.md).
